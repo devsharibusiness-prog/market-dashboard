@@ -1,769 +1,769 @@
 {
-  "generated_at": "2026-12-02T11:06:21Z",
-  "brief": "\ud83d\udfe2 Good day, SRIHARI! Here's your market pulse.  \n\ud83d\ude80 Today's headline mover is AEHR at +16.55% (Small cap).  \n\ud83d\udcca Breadth: 68 up vs 30 down on your watchlist.  \n\ud83d\udc9a Strength (oversold-in-uptrend): MSFT, JPM, TMO.  \n\u26a0 Pullback risk (overbought): PANW, AMPL.  \n\ud83d\udd0e Tip: open the Suggestions section for scored ideas. Signals are heuristics, not advice.",
+  "generated_at": "2026-12-03T15:14:24Z",
+  "brief": "\ud83d\udfe2 Good day, SRIHARI! Here's your market pulse.  \n\ud83d\ude80 Today's headline mover is PANW at +14.81% (Mega cap).  \n\ud83d\udcca Breadth: 36 up vs 63 down on your watchlist.  \n\ud83d\udc9a Strength (oversold-in-uptrend): MSFT, JNJ.  \n\u26a0 Pullback risk (overbought): PANW.  \n\ud83d\udd0e Tip: open the Suggestions section for scored ideas. Signals are heuristics, not advice.",
   "quotes": [
     {
       "ticker": "AAPL",
-      "price": 351.19,
-      "change_pct": -0.79,
+      "price": 346.57,
+      "change_pct": -1.25,
       "cap_tier": "Mega",
-      "market_cap_str": "$5.1T"
+      "market_cap_str": "$5.04T"
     },
     {
       "ticker": "MSFT",
-      "price": 475.46,
-      "change_pct": -2.41,
+      "price": 467.85,
+      "change_pct": -1.82,
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.47T"
+    },
+    {
+      "ticker": "NVDA",
+      "price": 148.13,
+      "change_pct": -2.37,
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.58T"
+    },
+    {
+      "ticker": "AMZN",
+      "price": 257.2,
+      "change_pct": -2.01,
+      "cap_tier": "Mega",
+      "market_cap_str": "$2.78T"
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 290.18,
+      "change_pct": -0.5,
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.57T"
+    },
+    {
+      "ticker": "GOOG",
+      "price": 286.73,
+      "change_pct": -0.61,
       "cap_tier": "Mega",
       "market_cap_str": "$3.53T"
     },
     {
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change_pct": 2.7,
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.78T"
-    },
-    {
-      "ticker": "AMZN",
-      "price": 262.48,
-      "change_pct": 1.45,
-      "cap_tier": "Mega",
-      "market_cap_str": "$2.84T"
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 299.98,
-      "change_pct": 1.63,
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.69T"
-    },
-    {
-      "ticker": "GOOG",
-      "price": 296.6,
-      "change_pct": 1.65,
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.65T"
-    },
-    {
       "ticker": "META",
-      "price": 647.97,
-      "change_pct": 2.29,
+      "price": 627.29,
+      "change_pct": -2.94,
       "cap_tier": "Mega",
-      "market_cap_str": "$1.66T"
+      "market_cap_str": "$1.6T"
     },
     {
       "ticker": "TSLA",
-      "price": 424.46,
-      "change_pct": 2.59,
+      "price": 423.9,
+      "change_pct": -0.16,
       "cap_tier": "Mega",
       "market_cap_str": "$1.68T"
     },
     {
       "ticker": "AVGO",
-      "price": 341.86,
-      "change_pct": 5.41,
+      "price": 339.67,
+      "change_pct": -0.2,
       "cap_tier": "Mega",
-      "market_cap_str": "$1.63T"
+      "market_cap_str": "$1.62T"
     },
     {
       "ticker": "LLY",
-      "price": 1376.94,
-      "change_pct": -1.25,
+      "price": 1398.17,
+      "change_pct": -0.88,
       "cap_tier": "Mega",
-      "market_cap_str": "$1.23T"
+      "market_cap_str": "$1.25T"
     },
     {
       "ticker": "JPM",
-      "price": 324.11,
-      "change_pct": 0.56,
+      "price": 319.23,
+      "change_pct": -1.81,
       "cap_tier": "Mega",
-      "market_cap_str": "$860.7B"
+      "market_cap_str": "$847.8B"
     },
     {
       "ticker": "V",
-      "price": 424.97,
-      "change_pct": -0.88,
+      "price": 427.73,
+      "change_pct": -1.24,
       "cap_tier": "Mega",
-      "market_cap_str": "$792.9B"
+      "market_cap_str": "$798.0B"
     },
     {
       "ticker": "MA",
-      "price": 661.42,
-      "change_pct": -0.35,
+      "price": 660.75,
+      "change_pct": -1.7,
       "cap_tier": "Mega",
-      "market_cap_str": "$576.2B"
+      "market_cap_str": "$575.6B"
     },
     {
       "ticker": "WMT",
-      "price": 127.35,
-      "change_pct": -2.06,
+      "price": 126.17,
+      "change_pct": -0.37,
       "cap_tier": "Mega",
-      "market_cap_str": "$1.01T"
+      "market_cap_str": "$999.1B"
     },
     {
       "ticker": "XOM",
-      "price": 162.11,
-      "change_pct": 0.38,
+      "price": 161.91,
+      "change_pct": -0.71,
       "cap_tier": "Mega",
-      "market_cap_str": "$661.3B"
+      "market_cap_str": "$660.5B"
     },
     {
       "ticker": "ORCL",
-      "price": 109.23,
-      "change_pct": -1.1,
+      "price": 105.18,
+      "change_pct": -1.88,
       "cap_tier": "Mega",
-      "market_cap_str": "$340.5B"
+      "market_cap_str": "$327.9B"
     },
     {
       "ticker": "NFLX",
-      "price": 61.02,
-      "change_pct": -0.91,
+      "price": 59.12,
+      "change_pct": -1.79,
       "cap_tier": "Mega",
-      "market_cap_str": "$250.6B"
+      "market_cap_str": "$242.7B"
     },
     {
       "ticker": "COST",
-      "price": 1077.06,
-      "change_pct": -0.25,
+      "price": 1103.09,
+      "change_pct": 1.17,
       "cap_tier": "Mega",
-      "market_cap_str": "$477.3B"
+      "market_cap_str": "$488.8B"
     },
     {
       "ticker": "JNJ",
-      "price": 265.81,
-      "change_pct": -1.9,
+      "price": 265.57,
+      "change_pct": -0.73,
       "cap_tier": "Mega",
-      "market_cap_str": "$639.9B"
+      "market_cap_str": "$639.3B"
     },
     {
       "ticker": "PG",
-      "price": 172.02,
-      "change_pct": -0.54,
+      "price": 174.1,
+      "change_pct": -0.13,
       "cap_tier": "Mega",
-      "market_cap_str": "$398.7B"
+      "market_cap_str": "$403.5B"
     },
     {
       "ticker": "HD",
-      "price": 355.28,
-      "change_pct": -0.0,
+      "price": 353.5,
+      "change_pct": -0.79,
       "cap_tier": "Mega",
-      "market_cap_str": "$354.5B"
+      "market_cap_str": "$352.7B"
     },
     {
       "ticker": "ABBV",
-      "price": 284.83,
-      "change_pct": -2.15,
+      "price": 286.73,
+      "change_pct": 0.19,
       "cap_tier": "Mega",
-      "market_cap_str": "$503.5B"
+      "market_cap_str": "$506.8B"
     },
     {
       "ticker": "BAC",
-      "price": 48.7,
-      "change_pct": 0.12,
+      "price": 47.53,
+      "change_pct": -2.0,
       "cap_tier": "Mega",
-      "market_cap_str": "$336.0B"
+      "market_cap_str": "$328.0B"
     },
     {
       "ticker": "KO",
-      "price": 93.98,
-      "change_pct": -1.5,
+      "price": 94.93,
+      "change_pct": 0.37,
       "cap_tier": "Mega",
-      "market_cap_str": "$404.3B"
+      "market_cap_str": "$408.4B"
     },
     {
       "ticker": "CRM",
-      "price": 194.49,
-      "change_pct": 0.48,
+      "price": 172.43,
+      "change_pct": -10.37,
       "cap_tier": "Large",
-      "market_cap_str": "$160.1B"
+      "market_cap_str": "$141.9B"
     },
     {
       "ticker": "ADBE",
-      "price": 223.14,
-      "change_pct": -1.45,
+      "price": 217.0,
+      "change_pct": -2.61,
       "cap_tier": "Large",
-      "market_cap_str": "$86.8B"
+      "market_cap_str": "$84.5B"
     },
     {
       "ticker": "AMD",
-      "price": 463.7,
-      "change_pct": 8.4,
+      "price": 476.7,
+      "change_pct": 4.14,
       "cap_tier": "Mega",
-      "market_cap_str": "$767.5B"
+      "market_cap_str": "$789.0B"
     },
     {
       "ticker": "QCOM",
-      "price": 170.67,
-      "change_pct": -0.04,
+      "price": 165.18,
+      "change_pct": -0.85,
       "cap_tier": "Large",
-      "market_cap_str": "$182.6B"
+      "market_cap_str": "$176.8B"
     },
     {
       "ticker": "TXN",
-      "price": 295.0,
-      "change_pct": 3.71,
+      "price": 288.6,
+      "change_pct": 1.32,
       "cap_tier": "Mega",
-      "market_cap_str": "$269.6B"
+      "market_cap_str": "$263.7B"
     },
     {
       "ticker": "AMGN",
-      "price": 466.63,
-      "change_pct": 0.02,
+      "price": 481.57,
+      "change_pct": -0.17,
       "cap_tier": "Mega",
-      "market_cap_str": "$252.4B"
+      "market_cap_str": "$260.5B"
     },
     {
       "ticker": "INTU",
-      "price": 273.72,
-      "change_pct": 1.18,
+      "price": 266.63,
+      "change_pct": -3.58,
       "cap_tier": "Large",
-      "market_cap_str": "$72.1B"
+      "market_cap_str": "$70.2B"
     },
     {
       "ticker": "LOW",
-      "price": 236.7,
-      "change_pct": 0.01,
+      "price": 238.51,
+      "change_pct": 0.86,
       "cap_tier": "Large",
-      "market_cap_str": "$132.8B"
+      "market_cap_str": "$133.8B"
     },
     {
       "ticker": "SPGI",
-      "price": 460.46,
-      "change_pct": -0.34,
+      "price": 458.45,
+      "change_pct": -2.04,
       "cap_tier": "Large",
-      "market_cap_str": "$133.5B"
+      "market_cap_str": "$132.9B"
     },
     {
       "ticker": "CAT",
-      "price": 590.01,
-      "change_pct": 3.1,
+      "price": 596.6,
+      "change_pct": 1.78,
       "cap_tier": "Mega",
-      "market_cap_str": "$270.0B"
+      "market_cap_str": "$273.0B"
     },
     {
       "ticker": "GE",
-      "price": 337.01,
-      "change_pct": 1.6,
+      "price": 337.86,
+      "change_pct": -0.09,
       "cap_tier": "Mega",
-      "market_cap_str": "$348.2B"
+      "market_cap_str": "$349.1B"
     },
     {
       "ticker": "BKNG",
-      "price": 150.78,
-      "change_pct": 0.59,
+      "price": 148.25,
+      "change_pct": -2.08,
       "cap_tier": "Large",
-      "market_cap_str": "$112.1B"
+      "market_cap_str": "$110.3B"
     },
     {
       "ticker": "TMO",
-      "price": 676.96,
-      "change_pct": -1.59,
+      "price": 702.39,
+      "change_pct": -0.02,
       "cap_tier": "Mega",
-      "market_cap_str": "$250.8B"
+      "market_cap_str": "$260.2B"
     },
     {
       "ticker": "SCHW",
-      "price": 93.5,
-      "change_pct": -0.34,
+      "price": 91.09,
+      "change_pct": -1.38,
       "cap_tier": "Large",
-      "market_cap_str": "$161.4B"
+      "market_cap_str": "$157.2B"
     },
     {
       "ticker": "PGR",
-      "price": 226.57,
-      "change_pct": -2.2,
+      "price": 226.85,
+      "change_pct": -1.1,
       "cap_tier": "Large",
-      "market_cap_str": "$130.9B"
+      "market_cap_str": "$131.1B"
     },
     {
       "ticker": "GILD",
-      "price": 174.36,
-      "change_pct": -0.4,
+      "price": 174.27,
+      "change_pct": 0.03,
       "cap_tier": "Mega",
-      "market_cap_str": "$216.3B"
+      "market_cap_str": "$216.2B"
     },
     {
       "ticker": "VRTX",
-      "price": 519.73,
-      "change_pct": 0.39,
+      "price": 534.8,
+      "change_pct": -0.94,
       "cap_tier": "Large",
-      "market_cap_str": "$131.8B"
+      "market_cap_str": "$135.6B"
     },
     {
       "ticker": "HON",
-      "price": 233.86,
-      "change_pct": 2.49,
+      "price": 234.86,
+      "change_pct": -0.6,
       "cap_tier": "Large",
-      "market_cap_str": "$74.2B"
+      "market_cap_str": "$74.5B"
     },
     {
       "ticker": "DE",
-      "price": 653.14,
-      "change_pct": -0.88,
+      "price": 662.97,
+      "change_pct": 2.7,
       "cap_tier": "Large",
-      "market_cap_str": "$176.1B"
+      "market_cap_str": "$178.8B"
     },
     {
       "ticker": "SYK",
-      "price": 315.59,
-      "change_pct": -3.43,
+      "price": 310.19,
+      "change_pct": -1.83,
       "cap_tier": "Large",
-      "market_cap_str": "$120.1B"
+      "market_cap_str": "$118.1B"
     },
     {
       "ticker": "PANW",
-      "price": 397.57,
-      "change_pct": -1.58,
+      "price": 464.49,
+      "change_pct": 14.81,
       "cap_tier": "Mega",
-      "market_cap_str": "$326.4B"
+      "market_cap_str": "$381.3B"
     },
     {
       "ticker": "ANET",
-      "price": 195.71,
-      "change_pct": 7.46,
+      "price": 198.9,
+      "change_pct": 0.01,
       "cap_tier": "Mega",
-      "market_cap_str": "$247.3B"
+      "market_cap_str": "$251.3B"
     },
     {
       "ticker": "LRCX",
-      "price": 207.14,
-      "change_pct": 4.57,
+      "price": 206.06,
+      "change_pct": 3.49,
       "cap_tier": "Mega",
-      "market_cap_str": "$258.8B"
+      "market_cap_str": "$257.4B"
     },
     {
       "ticker": "MU",
-      "price": 731.58,
-      "change_pct": 5.96,
+      "price": 748.33,
+      "change_pct": 4.01,
       "cap_tier": "Mega",
-      "market_cap_str": "$830.3B"
+      "market_cap_str": "$849.3B"
     },
     {
       "ticker": "ADP",
-      "price": 312.42,
-      "change_pct": -0.87,
+      "price": 311.49,
+      "change_pct": -1.79,
       "cap_tier": "Large",
-      "market_cap_str": "$123.3B"
+      "market_cap_str": "$123.0B"
     },
     {
       "ticker": "DKNG",
-      "price": 17.7,
-      "change_pct": -0.73,
+      "price": 17.08,
+      "change_pct": -0.29,
       "cap_tier": "Mid",
-      "market_cap_str": "$8.8B"
+      "market_cap_str": "$8.5B"
     },
     {
       "ticker": "RDDT",
-      "price": 98.8,
-      "change_pct": 3.35,
+      "price": 94.62,
+      "change_pct": -2.63,
       "cap_tier": "Large",
-      "market_cap_str": "$19.1B"
+      "market_cap_str": "$18.3B"
     },
     {
       "ticker": "CELH",
-      "price": 32.61,
-      "change_pct": 1.4,
+      "price": 32.35,
+      "change_pct": 4.59,
       "cap_tier": "Mid",
-      "market_cap_str": "$8.2B"
+      "market_cap_str": "$8.1B"
     },
     {
       "ticker": "ARM",
-      "price": 179.48,
-      "change_pct": 4.76,
+      "price": 176.4,
+      "change_pct": 1.48,
       "cap_tier": "Large",
-      "market_cap_str": "$192.0B"
+      "market_cap_str": "$188.7B"
     },
     {
       "ticker": "APP",
-      "price": 427.82,
-      "change_pct": 4.63,
+      "price": 399.32,
+      "change_pct": -5.46,
       "cap_tier": "Large",
-      "market_cap_str": "$141.7B"
+      "market_cap_str": "$132.3B"
     },
     {
       "ticker": "SOFI",
-      "price": 13.85,
-      "change_pct": 2.74,
+      "price": 13.52,
+      "change_pct": -1.89,
       "cap_tier": "Large",
-      "market_cap_str": "$18.0B"
+      "market_cap_str": "$17.6B"
     },
     {
       "ticker": "HOOD",
-      "price": 73.83,
-      "change_pct": 6.52,
+      "price": 72.07,
+      "change_pct": -4.44,
       "cap_tier": "Large",
-      "market_cap_str": "$66.5B"
+      "market_cap_str": "$64.9B"
     },
     {
       "ticker": "CAVA",
-      "price": 57.78,
-      "change_pct": 1.78,
-      "cap_tier": "Mid",
-      "market_cap_str": "$6.8B"
-    },
-    {
-      "ticker": "RKLB",
-      "price": 58.19,
-      "change_pct": 7.22,
-      "cap_tier": "Large",
-      "market_cap_str": "$39.2B"
-    },
-    {
-      "ticker": "PLTR",
-      "price": 180.55,
-      "change_pct": 7.22,
-      "cap_tier": "Mega",
-      "market_cap_str": "$435.0B"
-    },
-    {
-      "ticker": "UBER",
-      "price": 65.96,
-      "change_pct": 0.18,
-      "cap_tier": "Large",
-      "market_cap_str": "$134.7B"
-    },
-    {
-      "ticker": "LYFT",
-      "price": 17.34,
-      "change_pct": -0.46,
-      "cap_tier": "Mid",
-      "market_cap_str": "$6.6B"
-    },
-    {
-      "ticker": "FSLR",
-      "price": 155.66,
-      "change_pct": 5.2,
-      "cap_tier": "Large",
-      "market_cap_str": "$16.7B"
-    },
-    {
-      "ticker": "WING",
-      "price": 159.19,
-      "change_pct": -2.3,
-      "cap_tier": "Mid",
-      "market_cap_str": "$4.3B"
-    },
-    {
-      "ticker": "EME",
-      "price": 676.87,
-      "change_pct": 3.95,
-      "cap_tier": "Large",
-      "market_cap_str": "$29.6B"
-    },
-    {
-      "ticker": "DUOL",
-      "price": 158.54,
-      "change_pct": 4.49,
-      "cap_tier": "Mid",
-      "market_cap_str": "$7.5B"
-    },
-    {
-      "ticker": "PINS",
-      "price": 21.29,
-      "change_pct": 6.08,
-      "cap_tier": "Large",
-      "market_cap_str": "$12.2B"
-    },
-    {
-      "ticker": "BROS",
-      "price": 36.63,
-      "change_pct": -0.84,
-      "cap_tier": "Mid",
-      "market_cap_str": "$5.1B"
-    },
-    {
-      "ticker": "ELF",
-      "price": 119.88,
-      "change_pct": 3.59,
+      "price": 60.5,
+      "change_pct": 0.75,
       "cap_tier": "Mid",
       "market_cap_str": "$7.1B"
     },
     {
-      "ticker": "FTAI",
-      "price": 175.71,
-      "change_pct": 2.32,
+      "ticker": "RKLB",
+      "price": 59.42,
+      "change_pct": 1.47,
       "cap_tier": "Large",
-      "market_cap_str": "$18.0B"
+      "market_cap_str": "$40.0B"
+    },
+    {
+      "ticker": "PLTR",
+      "price": 182.61,
+      "change_pct": -0.67,
+      "cap_tier": "Mega",
+      "market_cap_str": "$440.0B"
+    },
+    {
+      "ticker": "UBER",
+      "price": 64.12,
+      "change_pct": -3.04,
+      "cap_tier": "Large",
+      "market_cap_str": "$130.9B"
+    },
+    {
+      "ticker": "LYFT",
+      "price": 16.85,
+      "change_pct": -3.27,
+      "cap_tier": "Mid",
+      "market_cap_str": "$6.4B"
+    },
+    {
+      "ticker": "FSLR",
+      "price": 152.85,
+      "change_pct": 0.68,
+      "cap_tier": "Large",
+      "market_cap_str": "$16.4B"
+    },
+    {
+      "ticker": "WING",
+      "price": 163.29,
+      "change_pct": -0.79,
+      "cap_tier": "Mid",
+      "market_cap_str": "$4.4B"
+    },
+    {
+      "ticker": "EME",
+      "price": 693.14,
+      "change_pct": 0.89,
+      "cap_tier": "Large",
+      "market_cap_str": "$30.3B"
+    },
+    {
+      "ticker": "DUOL",
+      "price": 146.46,
+      "change_pct": -3.43,
+      "cap_tier": "Mid",
+      "market_cap_str": "$6.9B"
+    },
+    {
+      "ticker": "PINS",
+      "price": 21.16,
+      "change_pct": -1.21,
+      "cap_tier": "Large",
+      "market_cap_str": "$12.1B"
+    },
+    {
+      "ticker": "BROS",
+      "price": 35.82,
+      "change_pct": -0.56,
+      "cap_tier": "Mid",
+      "market_cap_str": "$4.9B"
+    },
+    {
+      "ticker": "ELF",
+      "price": 123.17,
+      "change_pct": 2.65,
+      "cap_tier": "Mid",
+      "market_cap_str": "$7.3B"
+    },
+    {
+      "ticker": "FTAI",
+      "price": 182.4,
+      "change_pct": 2.55,
+      "cap_tier": "Large",
+      "market_cap_str": "$18.7B"
     },
     {
       "ticker": "ONON",
-      "price": 31.24,
-      "change_pct": 1.07,
+      "price": 30.62,
+      "change_pct": -0.39,
       "cap_tier": "Large",
-      "market_cap_str": "$10.5B"
+      "market_cap_str": "$10.2B"
     },
     {
       "ticker": "HIMS",
-      "price": 15.51,
-      "change_pct": 0.58,
+      "price": 14.97,
+      "change_pct": -1.25,
       "cap_tier": "Mid",
-      "market_cap_str": "$3.6B"
+      "market_cap_str": "$3.5B"
     },
     {
       "ticker": "CRDO",
-      "price": 117.02,
-      "change_pct": -2.83,
+      "price": 113.47,
+      "change_pct": 0.4,
       "cap_tier": "Large",
-      "market_cap_str": "$22.0B"
+      "market_cap_str": "$21.3B"
     },
     {
       "ticker": "ASTS",
-      "price": 29.55,
-      "change_pct": 3.36,
+      "price": 30.25,
+      "change_pct": 0.4,
       "cap_tier": "Large",
-      "market_cap_str": "$11.8B"
+      "market_cap_str": "$12.1B"
     },
     {
       "ticker": "NXT",
-      "price": 78.72,
-      "change_pct": 7.48,
+      "price": 78.39,
+      "change_pct": 1.59,
       "cap_tier": "Large",
       "market_cap_str": "$12.0B"
     },
     {
       "ticker": "IONQ",
-      "price": 27.89,
-      "change_pct": 6.21,
+      "price": 32.59,
+      "change_pct": 13.2,
       "cap_tier": "Large",
-      "market_cap_str": "$12.9B"
+      "market_cap_str": "$15.1B"
     },
     {
       "ticker": "RGTI",
-      "price": 9.92,
-      "change_pct": 11.34,
+      "price": 11.33,
+      "change_pct": 9.36,
       "cap_tier": "Mid",
-      "market_cap_str": "$3.4B"
+      "market_cap_str": "$3.9B"
     },
     {
       "ticker": "QBTS",
-      "price": 8.8,
-      "change_pct": 8.37,
+      "price": 10.26,
+      "change_pct": 9.38,
       "cap_tier": "Mid",
-      "market_cap_str": "$3.3B"
+      "market_cap_str": "$3.9B"
     },
     {
       "ticker": "SOUN",
-      "price": 3.06,
-      "change_pct": 8.13,
+      "price": 3.12,
+      "change_pct": -1.89,
       "cap_tier": "Small",
       "market_cap_str": "$1.5B"
     },
     {
       "ticker": "ACHR",
-      "price": 3.51,
-      "change_pct": 5.41,
+      "price": 3.55,
+      "change_pct": 1.14,
       "cap_tier": "Mid",
-      "market_cap_str": "$2.7B"
+      "market_cap_str": "$3.3B"
     },
     {
       "ticker": "JOBY",
-      "price": 4.09,
-      "change_pct": 1.74,
+      "price": 3.9,
+      "change_pct": 0.52,
       "cap_tier": "Mid",
-      "market_cap_str": "$4.2B"
+      "market_cap_str": "$4.0B"
     },
     {
       "ticker": "LUNR",
-      "price": 11.42,
-      "change_pct": 4.2,
+      "price": 11.28,
+      "change_pct": 0.09,
       "cap_tier": "Mid",
       "market_cap_str": "$2.0B"
     },
     {
       "ticker": "RDW",
-      "price": 7.06,
-      "change_pct": 4.9,
+      "price": 7.27,
+      "change_pct": 2.39,
       "cap_tier": "Small",
       "market_cap_str": "$1.8B"
     },
     {
       "ticker": "SATS",
-      "price": 89.48,
-      "change_pct": 3.01,
+      "price": 86.49,
+      "change_pct": -3.07,
       "cap_tier": "Unknown",
       "market_cap_str": null
     },
     {
       "ticker": "BKSY",
-      "price": 18.64,
-      "change_pct": 2.14,
+      "price": 17.61,
+      "change_pct": -2.0,
       "cap_tier": "Small",
-      "market_cap_str": "$766M"
+      "market_cap_str": "$724M"
     },
     {
       "ticker": "AUR",
-      "price": 4.18,
-      "change_pct": 0.48,
+      "price": 3.96,
+      "change_pct": -1.74,
       "cap_tier": "Mid",
-      "market_cap_str": "$8.4B"
+      "market_cap_str": "$8.0B"
     },
     {
       "ticker": "LAZR",
-      "price": 29.75,
-      "change_pct": 6.25,
+      "price": 30.6,
+      "change_pct": 3.83,
       "cap_tier": "Unknown",
       "market_cap_str": null
     },
     {
       "ticker": "AEHR",
-      "price": 54.02,
-      "change_pct": 16.55,
+      "price": 55.77,
+      "change_pct": 3.6,
       "cap_tier": "Small",
       "market_cap_str": "$1.8B"
     },
     {
       "ticker": "BTDR",
-      "price": 3.94,
-      "change_pct": 10.99,
+      "price": 3.64,
+      "change_pct": -11.22,
       "cap_tier": "Small",
-      "market_cap_str": "$1.1B"
+      "market_cap_str": "$1.0B"
     },
     {
       "ticker": "CLSK",
-      "price": 5.39,
-      "change_pct": 5.69,
+      "price": 5.45,
+      "change_pct": -6.2,
       "cap_tier": "Small",
       "market_cap_str": "$1.4B"
     },
     {
       "ticker": "RIOT",
-      "price": 19.89,
-      "change_pct": 5.63,
+      "price": 19.95,
+      "change_pct": -3.67,
       "cap_tier": "Mid",
       "market_cap_str": "$7.5B"
     },
     {
       "ticker": "MARA",
-      "price": 6.17,
-      "change_pct": 6.93,
+      "price": 5.74,
+      "change_pct": -10.17,
       "cap_tier": "Mid",
-      "market_cap_str": "$2.4B"
+      "market_cap_str": "$2.2B"
     },
     {
       "ticker": "UPWK",
-      "price": 7.91,
-      "change_pct": 0.89,
+      "price": 7.78,
+      "change_pct": -4.07,
       "cap_tier": "Small",
-      "market_cap_str": "$995M"
+      "market_cap_str": "$978M"
     },
     {
       "ticker": "FVRR",
-      "price": 7.21,
-      "change_pct": -1.23,
+      "price": 7.15,
+      "change_pct": -1.65,
       "cap_tier": "Small",
-      "market_cap_str": "$267M"
+      "market_cap_str": "$265M"
     },
     {
       "ticker": "COUR",
-      "price": 3.82,
-      "change_pct": 2.69,
+      "price": 3.94,
+      "change_pct": -1.01,
       "cap_tier": "Small",
-      "market_cap_str": "$968M"
+      "market_cap_str": "$998M"
     },
     {
       "ticker": "DNA",
-      "price": 7.66,
-      "change_pct": 1.32,
-      "cap_tier": "Small",
-      "market_cap_str": "$496M"
-    },
-    {
-      "ticker": "OUST",
-      "price": 33.04,
-      "change_pct": 11.85,
-      "cap_tier": "Mid",
-      "market_cap_str": "$2.4B"
-    },
-    {
-      "ticker": "BLZE",
-      "price": 8.32,
-      "change_pct": 14.13,
+      "price": 8.12,
+      "change_pct": 2.27,
       "cap_tier": "Small",
       "market_cap_str": "$526M"
     },
     {
+      "ticker": "OUST",
+      "price": 33.59,
+      "change_pct": 0.9,
+      "cap_tier": "Mid",
+      "market_cap_str": "$2.5B"
+    },
+    {
+      "ticker": "BLZE",
+      "price": 9.15,
+      "change_pct": 6.89,
+      "cap_tier": "Small",
+      "market_cap_str": "$578M"
+    },
+    {
       "ticker": "AMPL",
-      "price": 19.41,
-      "change_pct": 10.91,
+      "price": 19.25,
+      "change_pct": -1.74,
       "cap_tier": "Mid",
       "market_cap_str": "$2.5B"
     },
     {
       "ticker": "CRNC",
-      "price": 7.16,
-      "change_pct": 5.45,
+      "price": 7.76,
+      "change_pct": -0.64,
       "cap_tier": "Small",
-      "market_cap_str": "$324M"
+      "market_cap_str": "$361M"
     }
   ],
   "screen": [
     {
       "ticker": "AAPL",
-      "rsi": 53.1,
-      "vs_200ma": 15.0,
-      "pos_52w_pct": 93,
+      "rsi": 40.6,
+      "vs_200ma": 13.2,
+      "pos_52w_pct": 89,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$5.1T"
+      "market_cap_str": "$5.04T"
     },
     {
       "ticker": "MSFT",
       "rsi": 20.3,
-      "vs_200ma": 7.0,
-      "pos_52w_pct": 61,
+      "vs_200ma": 5.1,
+      "pos_52w_pct": 57,
       "signal": "keeper",
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.47T"
+    },
+    {
+      "ticker": "NVDA",
+      "rsi": 42.0,
+      "vs_200ma": -26.5,
+      "pos_52w_pct": 20,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.58T"
+    },
+    {
+      "ticker": "AMZN",
+      "rsi": 43.9,
+      "vs_200ma": 4.0,
+      "pos_52w_pct": 69,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$2.78T"
+    },
+    {
+      "ticker": "GOOGL",
+      "rsi": 45.8,
+      "vs_200ma": -13.6,
+      "pos_52w_pct": 18,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$3.57T"
+    },
+    {
+      "ticker": "GOOG",
+      "rsi": 45.4,
+      "vs_200ma": -14.0,
+      "pos_52w_pct": 17,
+      "signal": "watch",
       "cap_tier": "Mega",
       "market_cap_str": "$3.53T"
     },
     {
-      "ticker": "NVDA",
-      "rsi": 44.7,
-      "vs_200ma": -22.5,
-      "pos_52w_pct": 27,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.78T"
-    },
-    {
-      "ticker": "AMZN",
-      "rsi": 45.0,
-      "vs_200ma": 6.4,
-      "pos_52w_pct": 75,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$2.84T"
-    },
-    {
-      "ticker": "GOOGL",
-      "rsi": 56.2,
-      "vs_200ma": -10.7,
-      "pos_52w_pct": 25,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.69T"
-    },
-    {
-      "ticker": "GOOG",
-      "rsi": 56.2,
-      "vs_200ma": -11.1,
-      "pos_52w_pct": 24,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$3.65T"
-    },
-    {
       "ticker": "META",
-      "rsi": 51.5,
-      "vs_200ma": 3.4,
-      "pos_52w_pct": 49,
+      "rsi": 50.8,
+      "vs_200ma": 0.1,
+      "pos_52w_pct": 41,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$1.66T"
+      "market_cap_str": "$1.6T"
     },
     {
       "ticker": "TSLA",
-      "rsi": 63.4,
-      "vs_200ma": 11.4,
+      "rsi": 58.8,
+      "vs_200ma": 11.2,
       "pos_52w_pct": 66,
       "signal": "watch",
       "cap_tier": "Mega",
@@ -771,592 +771,592 @@
     },
     {
       "ticker": "AVGO",
-      "rsi": 52.5,
-      "vs_200ma": -6.7,
-      "pos_52w_pct": 27,
+      "rsi": 42.6,
+      "vs_200ma": -7.3,
+      "pos_52w_pct": 26,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$1.63T"
+      "market_cap_str": "$1.62T"
     },
     {
       "ticker": "LLY",
-      "rsi": 38.1,
-      "vs_200ma": 22.3,
-      "pos_52w_pct": 89,
+      "rsi": 44.6,
+      "vs_200ma": 23.8,
+      "pos_52w_pct": 92,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$1.23T"
+      "market_cap_str": "$1.25T"
     },
     {
       "ticker": "JPM",
-      "rsi": 34.1,
-      "vs_200ma": 0.3,
-      "pos_52w_pct": 54,
-      "signal": "keeper",
+      "rsi": 30.8,
+      "vs_200ma": -1.3,
+      "pos_52w_pct": 48,
+      "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$860.7B"
+      "market_cap_str": "$847.8B"
     },
     {
       "ticker": "V",
-      "rsi": 51.4,
-      "vs_200ma": 21.1,
-      "pos_52w_pct": 92,
+      "rsi": 54.8,
+      "vs_200ma": 21.5,
+      "pos_52w_pct": 94,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$792.9B"
+      "market_cap_str": "$798.0B"
     },
     {
       "ticker": "MA",
-      "rsi": 51.3,
-      "vs_200ma": 21.0,
+      "rsi": 53.6,
+      "vs_200ma": 20.5,
       "pos_52w_pct": 94,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$576.2B"
+      "market_cap_str": "$575.6B"
     },
     {
       "ticker": "WMT",
-      "rsi": 54.8,
-      "vs_200ma": 7.3,
-      "pos_52w_pct": 79,
+      "rsi": 49.9,
+      "vs_200ma": 6.3,
+      "pos_52w_pct": 75,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$1.01T"
+      "market_cap_str": "$999.1B"
     },
     {
       "ticker": "XOM",
-      "rsi": 47.5,
-      "vs_200ma": 4.4,
+      "rsi": 35.7,
+      "vs_200ma": 4.2,
       "pos_52w_pct": 68,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$661.3B"
+      "market_cap_str": "$660.5B"
     },
     {
       "ticker": "ORCL",
-      "rsi": 43.5,
-      "vs_200ma": -27.6,
-      "pos_52w_pct": 6,
+      "rsi": 31.7,
+      "vs_200ma": -30.1,
+      "pos_52w_pct": 3,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$340.5B"
+      "market_cap_str": "$327.9B"
     },
     {
       "ticker": "NFLX",
-      "rsi": 42.4,
-      "vs_200ma": -23.1,
-      "pos_52w_pct": 8,
+      "rsi": 36.8,
+      "vs_200ma": -25.3,
+      "pos_52w_pct": 5,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$250.6B"
+      "market_cap_str": "$242.7B"
     },
     {
       "ticker": "COST",
-      "rsi": 64.5,
-      "vs_200ma": 13.0,
-      "pos_52w_pct": 92,
+      "rsi": 64.6,
+      "vs_200ma": 15.6,
+      "pos_52w_pct": 100,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$477.3B"
+      "market_cap_str": "$488.8B"
     },
     {
       "ticker": "JNJ",
-      "rsi": 36.3,
-      "vs_200ma": 6.6,
+      "rsi": 33.4,
+      "vs_200ma": 6.4,
       "pos_52w_pct": 79,
-      "signal": "watch",
+      "signal": "keeper",
       "cap_tier": "Mega",
-      "market_cap_str": "$639.9B"
+      "market_cap_str": "$639.3B"
     },
     {
       "ticker": "PG",
-      "rsi": 59.2,
-      "vs_200ma": 15.5,
-      "pos_52w_pct": 97,
+      "rsi": 65.6,
+      "vs_200ma": 16.7,
+      "pos_52w_pct": 99,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$398.7B"
+      "market_cap_str": "$403.5B"
     },
     {
       "ticker": "HD",
-      "rsi": 54.4,
-      "vs_200ma": 8.4,
-      "pos_52w_pct": 73,
+      "rsi": 55.4,
+      "vs_200ma": 7.9,
+      "pos_52w_pct": 71,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$354.5B"
+      "market_cap_str": "$352.7B"
     },
     {
       "ticker": "ABBV",
-      "rsi": 40.1,
-      "vs_200ma": 17.6,
-      "pos_52w_pct": 85,
+      "rsi": 41.6,
+      "vs_200ma": 18.1,
+      "pos_52w_pct": 87,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$503.5B"
+      "market_cap_str": "$506.8B"
     },
     {
       "ticker": "BAC",
-      "rsi": 36.3,
-      "vs_200ma": -10.2,
-      "pos_52w_pct": 13,
+      "rsi": 31.9,
+      "vs_200ma": -12.3,
+      "pos_52w_pct": 7,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$336.0B"
+      "market_cap_str": "$328.0B"
     },
     {
       "ticker": "KO",
-      "rsi": 40.8,
-      "vs_200ma": 12.7,
-      "pos_52w_pct": 85,
+      "rsi": 42.5,
+      "vs_200ma": 13.6,
+      "pos_52w_pct": 88,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$404.3B"
+      "market_cap_str": "$408.4B"
     },
     {
       "ticker": "CRM",
-      "rsi": 35.5,
-      "vs_200ma": -1.5,
-      "pos_52w_pct": 39,
+      "rsi": 22.7,
+      "vs_200ma": -12.6,
+      "pos_52w_pct": 20,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$160.1B"
+      "market_cap_str": "$141.9B"
     },
     {
       "ticker": "ADBE",
-      "rsi": 39.8,
-      "vs_200ma": -9.0,
-      "pos_52w_pct": 18,
+      "rsi": 34.7,
+      "vs_200ma": -11.4,
+      "pos_52w_pct": 14,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$86.8B"
+      "market_cap_str": "$84.5B"
     },
     {
       "ticker": "AMD",
-      "rsi": 43.8,
-      "vs_200ma": 6.3,
-      "pos_52w_pct": 59,
+      "rsi": 35.5,
+      "vs_200ma": 8.6,
+      "pos_52w_pct": 62,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$767.5B"
+      "market_cap_str": "$789.0B"
     },
     {
       "ticker": "QCOM",
-      "rsi": 48.1,
-      "vs_200ma": 0.1,
-      "pos_52w_pct": 38,
+      "rsi": 42.1,
+      "vs_200ma": -3.3,
+      "pos_52w_pct": 34,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$182.6B"
+      "market_cap_str": "$176.8B"
     },
     {
       "ticker": "TXN",
-      "rsi": 48.3,
-      "vs_200ma": 10.9,
-      "pos_52w_pct": 79,
+      "rsi": 42.7,
+      "vs_200ma": 8.3,
+      "pos_52w_pct": 75,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$269.6B"
+      "market_cap_str": "$263.7B"
     },
     {
       "ticker": "AMGN",
-      "rsi": 52.3,
-      "vs_200ma": 22.2,
-      "pos_52w_pct": 95,
+      "rsi": 58.5,
+      "vs_200ma": 25.7,
+      "pos_52w_pct": 100,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$252.4B"
+      "market_cap_str": "$260.5B"
     },
     {
       "ticker": "INTU",
-      "rsi": 18.7,
-      "vs_200ma": -19.6,
-      "pos_52w_pct": 5,
+      "rsi": 17.9,
+      "vs_200ma": -21.4,
+      "pos_52w_pct": 3,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$72.1B"
+      "market_cap_str": "$70.2B"
     },
     {
       "ticker": "LOW",
-      "rsi": 56.8,
-      "vs_200ma": 8.3,
-      "pos_52w_pct": 56,
+      "rsi": 66.6,
+      "vs_200ma": 9.3,
+      "pos_52w_pct": 58,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$132.8B"
+      "market_cap_str": "$133.8B"
     },
     {
       "ticker": "SPGI",
-      "rsi": 41.8,
-      "vs_200ma": 10.9,
-      "pos_52w_pct": 65,
+      "rsi": 44.4,
+      "vs_200ma": 10.2,
+      "pos_52w_pct": 63,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$133.5B"
+      "market_cap_str": "$132.9B"
     },
     {
       "ticker": "CAT",
-      "rsi": 51.3,
-      "vs_200ma": -25.8,
-      "pos_52w_pct": 14,
+      "rsi": 47.9,
+      "vs_200ma": -24.8,
+      "pos_52w_pct": 16,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$270.0B"
+      "market_cap_str": "$273.0B"
     },
     {
       "ticker": "GE",
-      "rsi": 49.4,
-      "vs_200ma": 4.1,
+      "rsi": 55.3,
+      "vs_200ma": 4.3,
       "pos_52w_pct": 60,
       "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$348.2B"
+      "market_cap_str": "$349.1B"
     },
     {
       "ticker": "BKNG",
-      "rsi": 33.1,
-      "vs_200ma": -12.6,
-      "pos_52w_pct": 8,
+      "rsi": 25.9,
+      "vs_200ma": -14.0,
+      "pos_52w_pct": 5,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$112.1B"
+      "market_cap_str": "$110.3B"
     },
     {
       "ticker": "TMO",
-      "rsi": 32.3,
-      "vs_200ma": 20.3,
-      "pos_52w_pct": 84,
-      "signal": "keeper",
+      "rsi": 51.2,
+      "vs_200ma": 24.4,
+      "pos_52w_pct": 93,
+      "signal": "watch",
       "cap_tier": "Mega",
-      "market_cap_str": "$250.8B"
+      "market_cap_str": "$260.2B"
     },
     {
       "ticker": "SCHW",
-      "rsi": 53.2,
-      "vs_200ma": -2.6,
-      "pos_52w_pct": 31,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$161.4B"
-    },
-    {
-      "ticker": "PGR",
-      "rsi": 43.5,
-      "vs_200ma": 6.9,
-      "pos_52w_pct": 74,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$130.9B"
-    },
-    {
-      "ticker": "GILD",
-      "rsi": 56.6,
-      "vs_200ma": 22.8,
-      "pos_52w_pct": 94,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$216.3B"
-    },
-    {
-      "ticker": "VRTX",
-      "rsi": 39.6,
-      "vs_200ma": 6.7,
-      "pos_52w_pct": 68,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$131.8B"
-    },
-    {
-      "ticker": "HON",
-      "rsi": 56.9,
-      "vs_200ma": 2.8,
-      "pos_52w_pct": 62,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$74.2B"
-    },
-    {
-      "ticker": "DE",
-      "rsi": 40.5,
-      "vs_200ma": 6.3,
-      "pos_52w_pct": 78,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$176.1B"
-    },
-    {
-      "ticker": "SYK",
-      "rsi": 44.1,
-      "vs_200ma": -0.8,
-      "pos_52w_pct": 41,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$120.1B"
-    },
-    {
-      "ticker": "PANW",
-      "rsi": 70.7,
-      "vs_200ma": 38.2,
-      "pos_52w_pct": 92,
-      "signal": "dip-risk",
-      "cap_tier": "Mega",
-      "market_cap_str": "$326.4B"
-    },
-    {
-      "ticker": "ANET",
-      "rsi": 54.0,
-      "vs_200ma": 15.3,
-      "pos_52w_pct": 79,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$247.3B"
-    },
-    {
-      "ticker": "LRCX",
-      "rsi": 44.6,
-      "vs_200ma": -26.6,
-      "pos_52w_pct": 19,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$258.8B"
-    },
-    {
-      "ticker": "MU",
-      "rsi": 50.5,
-      "vs_200ma": -6.3,
-      "pos_52w_pct": 51,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$830.3B"
-    },
-    {
-      "ticker": "ADP",
-      "rsi": 57.7,
-      "vs_200ma": 27.3,
-      "pos_52w_pct": 95,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$123.3B"
-    },
-    {
-      "ticker": "DKNG",
-      "rsi": 36.9,
-      "vs_200ma": -23.7,
-      "pos_52w_pct": 9,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$8.8B"
-    },
-    {
-      "ticker": "RDDT",
-      "rsi": 50.1,
-      "vs_200ma": -34.3,
-      "pos_52w_pct": 8,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$19.1B"
-    },
-    {
-      "ticker": "CELH",
-      "rsi": 49.3,
-      "vs_200ma": 0.7,
-      "pos_52w_pct": 27,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$8.2B"
-    },
-    {
-      "ticker": "ARM",
-      "rsi": 49.3,
-      "vs_200ma": -23.9,
+      "rsi": 48.9,
+      "vs_200ma": -5.1,
       "pos_52w_pct": 22,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$192.0B"
+      "market_cap_str": "$157.2B"
+    },
+    {
+      "ticker": "PGR",
+      "rsi": 39.5,
+      "vs_200ma": 6.9,
+      "pos_52w_pct": 75,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$131.1B"
+    },
+    {
+      "ticker": "GILD",
+      "rsi": 63.4,
+      "vs_200ma": 22.5,
+      "pos_52w_pct": 94,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$216.2B"
+    },
+    {
+      "ticker": "VRTX",
+      "rsi": 47.5,
+      "vs_200ma": 9.7,
+      "pos_52w_pct": 79,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$135.6B"
+    },
+    {
+      "ticker": "HON",
+      "rsi": 63.4,
+      "vs_200ma": 3.3,
+      "pos_52w_pct": 63,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$74.5B"
+    },
+    {
+      "ticker": "DE",
+      "rsi": 45.8,
+      "vs_200ma": 7.8,
+      "pos_52w_pct": 82,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$178.8B"
+    },
+    {
+      "ticker": "SYK",
+      "rsi": 48.4,
+      "vs_200ma": -2.3,
+      "pos_52w_pct": 36,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$118.1B"
+    },
+    {
+      "ticker": "PANW",
+      "rsi": 82.4,
+      "vs_200ma": 60.0,
+      "pos_52w_pct": 100,
+      "signal": "dip-risk",
+      "cap_tier": "Mega",
+      "market_cap_str": "$381.3B"
+    },
+    {
+      "ticker": "ANET",
+      "rsi": 46.6,
+      "vs_200ma": 16.8,
+      "pos_52w_pct": 82,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$251.3B"
+    },
+    {
+      "ticker": "LRCX",
+      "rsi": 40.3,
+      "vs_200ma": -26.7,
+      "pos_52w_pct": 19,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$257.4B"
+    },
+    {
+      "ticker": "MU",
+      "rsi": 45.8,
+      "vs_200ma": -4.5,
+      "pos_52w_pct": 53,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$849.3B"
+    },
+    {
+      "ticker": "ADP",
+      "rsi": 53.3,
+      "vs_200ma": 26.4,
+      "pos_52w_pct": 94,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$123.0B"
+    },
+    {
+      "ticker": "DKNG",
+      "rsi": 33.5,
+      "vs_200ma": -26.2,
+      "pos_52w_pct": 6,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$8.5B"
+    },
+    {
+      "ticker": "RDDT",
+      "rsi": 43.0,
+      "vs_200ma": -36.9,
+      "pos_52w_pct": 5,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$18.3B"
+    },
+    {
+      "ticker": "CELH",
+      "rsi": 51.5,
+      "vs_200ma": 0.3,
+      "pos_52w_pct": 26,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$8.1B"
+    },
+    {
+      "ticker": "ARM",
+      "rsi": 41.0,
+      "vs_200ma": -25.4,
+      "pos_52w_pct": 21,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$188.7B"
     },
     {
       "ticker": "APP",
-      "rsi": 58.4,
-      "vs_200ma": 6.0,
-      "pos_52w_pct": 39,
+      "rsi": 51.4,
+      "vs_200ma": -1.1,
+      "pos_52w_pct": 34,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$141.7B"
+      "market_cap_str": "$132.3B"
     },
     {
       "ticker": "SOFI",
-      "rsi": 28.0,
-      "vs_200ma": -18.1,
-      "pos_52w_pct": 8,
+      "rsi": 30.2,
+      "vs_200ma": -19.8,
+      "pos_52w_pct": 6,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$18.0B"
+      "market_cap_str": "$17.6B"
     },
     {
       "ticker": "HOOD",
-      "rsi": 40.8,
-      "vs_200ma": -18.5,
-      "pos_52w_pct": 16,
+      "rsi": 38.2,
+      "vs_200ma": -20.5,
+      "pos_52w_pct": 13,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$66.5B"
+      "market_cap_str": "$64.9B"
     },
     {
       "ticker": "CAVA",
-      "rsi": 44.5,
-      "vs_200ma": -18.2,
-      "pos_52w_pct": 18,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$6.8B"
-    },
-    {
-      "ticker": "RKLB",
-      "rsi": 44.9,
-      "vs_200ma": -24.6,
-      "pos_52w_pct": 15,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$39.2B"
-    },
-    {
-      "ticker": "PLTR",
-      "rsi": 57.6,
-      "vs_200ma": 16.5,
-      "pos_52w_pct": 72,
-      "signal": "watch",
-      "cap_tier": "Mega",
-      "market_cap_str": "$435.0B"
-    },
-    {
-      "ticker": "UBER",
-      "rsi": 35.0,
-      "vs_200ma": -8.6,
-      "pos_52w_pct": 9,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$134.7B"
-    },
-    {
-      "ticker": "LYFT",
-      "rsi": 52.6,
-      "vs_200ma": 14.6,
-      "pos_52w_pct": 45,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$6.6B"
-    },
-    {
-      "ticker": "FSLR",
-      "rsi": 31.2,
-      "vs_200ma": -25.5,
-      "pos_52w_pct": 10,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$16.7B"
-    },
-    {
-      "ticker": "WING",
-      "rsi": 42.2,
-      "vs_200ma": 5.1,
-      "pos_52w_pct": 33,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$4.3B"
-    },
-    {
-      "ticker": "EME",
-      "rsi": 57.3,
-      "vs_200ma": -12.3,
+      "rsi": 56.7,
+      "vs_200ma": -14.2,
       "pos_52w_pct": 24,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$29.6B"
-    },
-    {
-      "ticker": "DUOL",
-      "rsi": 51.3,
-      "vs_200ma": 25.8,
-      "pos_52w_pct": 58,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$7.5B"
-    },
-    {
-      "ticker": "PINS",
-      "rsi": 63.4,
-      "vs_200ma": 4.4,
-      "pos_52w_pct": 47,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$12.2B"
-    },
-    {
-      "ticker": "BROS",
-      "rsi": 55.2,
-      "vs_200ma": -28.5,
-      "pos_52w_pct": 9,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$5.1B"
-    },
-    {
-      "ticker": "ELF",
-      "rsi": 51.5,
-      "vs_200ma": 42.2,
-      "pos_52w_pct": 100,
       "signal": "watch",
       "cap_tier": "Mid",
       "market_cap_str": "$7.1B"
     },
     {
-      "ticker": "FTAI",
-      "rsi": 43.0,
-      "vs_200ma": -20.2,
-      "pos_52w_pct": 16,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$18.0B"
-    },
-    {
-      "ticker": "ONON",
-      "rsi": 32.8,
-      "vs_200ma": -11.8,
-      "pos_52w_pct": 19,
-      "signal": "watch",
-      "cap_tier": "Large",
-      "market_cap_str": "$10.5B"
-    },
-    {
-      "ticker": "HIMS",
-      "rsi": 31.2,
-      "vs_200ma": -41.2,
-      "pos_52w_pct": 4,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$3.6B"
-    },
-    {
-      "ticker": "CRDO",
-      "rsi": 44.5,
-      "vs_200ma": -35.3,
+      "ticker": "RKLB",
+      "rsi": 44.2,
+      "vs_200ma": -22.8,
       "pos_52w_pct": 14,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$22.0B"
+      "market_cap_str": "$40.0B"
+    },
+    {
+      "ticker": "PLTR",
+      "rsi": 57.1,
+      "vs_200ma": 17.5,
+      "pos_52w_pct": 74,
+      "signal": "watch",
+      "cap_tier": "Mega",
+      "market_cap_str": "$440.0B"
+    },
+    {
+      "ticker": "UBER",
+      "rsi": 31.7,
+      "vs_200ma": -11.1,
+      "pos_52w_pct": 2,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$130.9B"
+    },
+    {
+      "ticker": "LYFT",
+      "rsi": 52.0,
+      "vs_200ma": 11.1,
+      "pos_52w_pct": 41,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$6.4B"
+    },
+    {
+      "ticker": "FSLR",
+      "rsi": 34.7,
+      "vs_200ma": -26.5,
+      "pos_52w_pct": 8,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$16.4B"
+    },
+    {
+      "ticker": "WING",
+      "rsi": 53.6,
+      "vs_200ma": 8.5,
+      "pos_52w_pct": 36,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$4.4B"
+    },
+    {
+      "ticker": "EME",
+      "rsi": 57.4,
+      "vs_200ma": -10.1,
+      "pos_52w_pct": 28,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$30.3B"
+    },
+    {
+      "ticker": "DUOL",
+      "rsi": 42.0,
+      "vs_200ma": 15.8,
+      "pos_52w_pct": 47,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$6.9B"
+    },
+    {
+      "ticker": "PINS",
+      "rsi": 61.7,
+      "vs_200ma": 3.5,
+      "pos_52w_pct": 46,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$12.1B"
+    },
+    {
+      "ticker": "BROS",
+      "rsi": 58.8,
+      "vs_200ma": -29.8,
+      "pos_52w_pct": 8,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$4.9B"
+    },
+    {
+      "ticker": "ELF",
+      "rsi": 61.0,
+      "vs_200ma": 45.5,
+      "pos_52w_pct": 100,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$7.3B"
+    },
+    {
+      "ticker": "FTAI",
+      "rsi": 49.7,
+      "vs_200ma": -16.8,
+      "pos_52w_pct": 21,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$18.7B"
+    },
+    {
+      "ticker": "ONON",
+      "rsi": 36.5,
+      "vs_200ma": -13.1,
+      "pos_52w_pct": 16,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$10.2B"
+    },
+    {
+      "ticker": "HIMS",
+      "rsi": 17.8,
+      "vs_200ma": -43.2,
+      "pos_52w_pct": 2,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$3.5B"
+    },
+    {
+      "ticker": "CRDO",
+      "rsi": 37.7,
+      "vs_200ma": -37.2,
+      "pos_52w_pct": 12,
+      "signal": "watch",
+      "cap_tier": "Large",
+      "market_cap_str": "$21.3B"
     },
     {
       "ticker": "ASTS",
-      "rsi": 42.3,
-      "vs_200ma": -57.6,
+      "rsi": 40.5,
+      "vs_200ma": -56.2,
       "pos_52w_pct": 6,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$11.8B"
+      "market_cap_str": "$12.1B"
     },
     {
       "ticker": "NXT",
-      "rsi": 32.5,
+      "rsi": 36.2,
       "vs_200ma": -24.4,
       "pos_52w_pct": 14,
       "signal": "watch",
@@ -1365,134 +1365,134 @@
     },
     {
       "ticker": "IONQ",
-      "rsi": 34.8,
-      "vs_200ma": -31.4,
-      "pos_52w_pct": 14,
+      "rsi": 53.6,
+      "vs_200ma": -19.7,
+      "pos_52w_pct": 23,
       "signal": "watch",
       "cap_tier": "Large",
-      "market_cap_str": "$12.9B"
+      "market_cap_str": "$15.1B"
     },
     {
       "ticker": "RGTI",
-      "rsi": 37.3,
-      "vs_200ma": -38.4,
-      "pos_52w_pct": 12,
+      "rsi": 56.0,
+      "vs_200ma": -29.4,
+      "pos_52w_pct": 18,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$3.4B"
+      "market_cap_str": "$3.9B"
     },
     {
       "ticker": "QBTS",
-      "rsi": 39.1,
-      "vs_200ma": -50.6,
-      "pos_52w_pct": 9,
+      "rsi": 52.6,
+      "vs_200ma": -42.1,
+      "pos_52w_pct": 15,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$3.3B"
+      "market_cap_str": "$3.9B"
     },
     {
       "ticker": "SOUN",
-      "rsi": 32.6,
-      "vs_200ma": -53.5,
-      "pos_52w_pct": 4,
+      "rsi": 38.9,
+      "vs_200ma": -52.3,
+      "pos_52w_pct": 5,
       "signal": "watch",
       "cap_tier": "Small",
       "market_cap_str": "$1.5B"
     },
     {
       "ticker": "ACHR",
-      "rsi": 30.5,
-      "vs_200ma": -35.0,
-      "pos_52w_pct": 10,
+      "rsi": 34.0,
+      "vs_200ma": -33.9,
+      "pos_52w_pct": 11,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$2.7B"
+      "market_cap_str": "$3.3B"
     },
     {
       "ticker": "JOBY",
-      "rsi": 24.2,
-      "vs_200ma": -48.0,
-      "pos_52w_pct": 5,
+      "rsi": 27.5,
+      "vs_200ma": -50.0,
+      "pos_52w_pct": 3,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$4.2B"
+      "market_cap_str": "$4.0B"
     },
     {
       "ticker": "LUNR",
-      "rsi": 48.0,
-      "vs_200ma": -39.6,
-      "pos_52w_pct": 8,
+      "rsi": 39.9,
+      "vs_200ma": -40.1,
+      "pos_52w_pct": 7,
       "signal": "watch",
       "cap_tier": "Mid",
       "market_cap_str": "$2.0B"
     },
     {
       "ticker": "RDW",
-      "rsi": 40.4,
-      "vs_200ma": -34.0,
-      "pos_52w_pct": 9,
+      "rsi": 42.6,
+      "vs_200ma": -32.0,
+      "pos_52w_pct": 8,
       "signal": "watch",
       "cap_tier": "Small",
       "market_cap_str": "$1.8B"
     },
     {
       "ticker": "SATS",
-      "rsi": 40.5,
+      "rsi": 34.2,
       "vs_200ma": null,
-      "pos_52w_pct": 38,
+      "pos_52w_pct": 11,
       "signal": "watch",
       "cap_tier": "Unknown",
       "market_cap_str": null
     },
     {
       "ticker": "BKSY",
-      "rsi": 32.2,
-      "vs_200ma": -30.5,
-      "pos_52w_pct": 7,
+      "rsi": 30.7,
+      "vs_200ma": -34.2,
+      "pos_52w_pct": 5,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$766M"
+      "market_cap_str": "$724M"
     },
     {
       "ticker": "AUR",
-      "rsi": 40.2,
-      "vs_200ma": -25.4,
-      "pos_52w_pct": 14,
+      "rsi": 39.2,
+      "vs_200ma": -29.2,
+      "pos_52w_pct": 9,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$8.4B"
+      "market_cap_str": "$8.0B"
     },
     {
       "ticker": "LAZR",
-      "rsi": 51.8,
+      "rsi": 49.9,
       "vs_200ma": null,
-      "pos_52w_pct": 25,
+      "pos_52w_pct": 28,
       "signal": "watch",
       "cap_tier": "Unknown",
       "market_cap_str": null
     },
     {
       "ticker": "AEHR",
-      "rsi": 45.4,
-      "vs_200ma": -29.8,
-      "pos_52w_pct": 27,
+      "rsi": 44.9,
+      "vs_200ma": -27.8,
+      "pos_52w_pct": 28,
       "signal": "watch",
       "cap_tier": "Small",
       "market_cap_str": "$1.8B"
     },
     {
       "ticker": "BTDR",
-      "rsi": 32.1,
-      "vs_200ma": -63.6,
-      "pos_52w_pct": 7,
+      "rsi": 29.3,
+      "vs_200ma": -66.2,
+      "pos_52w_pct": 5,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$1.1B"
+      "market_cap_str": "$1.0B"
     },
     {
       "ticker": "CLSK",
-      "rsi": 35.1,
-      "vs_200ma": -54.2,
+      "rsi": 33.9,
+      "vs_200ma": -53.6,
       "pos_52w_pct": 4,
       "signal": "watch",
       "cap_tier": "Small",
@@ -1500,7 +1500,7 @@
     },
     {
       "ticker": "RIOT",
-      "rsi": 59.1,
+      "rsi": 59.8,
       "vs_200ma": 2.0,
       "pos_52w_pct": 48,
       "signal": "watch",
@@ -1509,842 +1509,842 @@
     },
     {
       "ticker": "MARA",
-      "rsi": 37.3,
-      "vs_200ma": -41.2,
-      "pos_52w_pct": 11,
+      "rsi": 34.4,
+      "vs_200ma": -45.2,
+      "pos_52w_pct": 7,
       "signal": "watch",
       "cap_tier": "Mid",
-      "market_cap_str": "$2.4B"
+      "market_cap_str": "$2.2B"
     },
     {
       "ticker": "UPWK",
-      "rsi": 15.7,
-      "vs_200ma": -17.7,
+      "rsi": 16.2,
+      "vs_200ma": -18.6,
       "pos_52w_pct": 0,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$995M"
+      "market_cap_str": "$978M"
     },
     {
       "ticker": "FVRR",
-      "rsi": 24.4,
-      "vs_200ma": -26.6,
+      "rsi": 28.0,
+      "vs_200ma": -26.8,
       "pos_52w_pct": 0,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$267M"
+      "market_cap_str": "$265M"
     },
     {
       "ticker": "COUR",
-      "rsi": 52.7,
-      "vs_200ma": -29.6,
-      "pos_52w_pct": 8,
+      "rsi": 67.0,
+      "vs_200ma": -27.1,
+      "pos_52w_pct": 10,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$968M"
+      "market_cap_str": "$998M"
     },
     {
       "ticker": "DNA",
-      "rsi": 14.6,
-      "vs_200ma": -10.6,
-      "pos_52w_pct": 23,
-      "signal": "watch",
-      "cap_tier": "Small",
-      "market_cap_str": "$496M"
-    },
-    {
-      "ticker": "OUST",
-      "rsi": 41.2,
-      "vs_200ma": -1.0,
-      "pos_52w_pct": 36,
-      "signal": "watch",
-      "cap_tier": "Mid",
-      "market_cap_str": "$2.4B"
-    },
-    {
-      "ticker": "BLZE",
-      "rsi": 52.2,
-      "vs_200ma": -12.7,
-      "pos_52w_pct": 29,
+      "rsi": 28.1,
+      "vs_200ma": -5.1,
+      "pos_52w_pct": 28,
       "signal": "watch",
       "cap_tier": "Small",
       "market_cap_str": "$526M"
     },
     {
+      "ticker": "OUST",
+      "rsi": 44.7,
+      "vs_200ma": 0.2,
+      "pos_52w_pct": 37,
+      "signal": "watch",
+      "cap_tier": "Mid",
+      "market_cap_str": "$2.5B"
+    },
+    {
+      "ticker": "BLZE",
+      "rsi": 52.3,
+      "vs_200ma": -4.4,
+      "pos_52w_pct": 34,
+      "signal": "watch",
+      "cap_tier": "Small",
+      "market_cap_str": "$578M"
+    },
+    {
       "ticker": "AMPL",
-      "rsi": 70.7,
-      "vs_200ma": 85.1,
-      "pos_52w_pct": 100,
-      "signal": "dip-risk",
+      "rsi": 65.4,
+      "vs_200ma": 81.3,
+      "pos_52w_pct": 98,
+      "signal": "watch",
       "cap_tier": "Mid",
       "market_cap_str": "$2.5B"
     },
     {
       "ticker": "CRNC",
-      "rsi": 32.4,
-      "vs_200ma": -17.5,
-      "pos_52w_pct": 17,
+      "rsi": 45.2,
+      "vs_200ma": -10.5,
+      "pos_52w_pct": 25,
       "signal": "watch",
       "cap_tier": "Small",
-      "market_cap_str": "$324M"
+      "market_cap_str": "$361M"
     }
   ],
   "trades": [
     {
       "ticker": "AAPL",
-      "atr": 7.45,
+      "atr": 7.26,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 351.19,
-          "stop": 343.74,
-          "target": 362.37,
+          "entry": 346.57,
+          "stop": 339.31,
+          "target": 357.46,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 351.19,
-          "stop": 340.01,
-          "target": 373.54,
+          "entry": 346.57,
+          "stop": 335.68,
+          "target": 368.35,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 351.19,
-          "stop": 328.84,
-          "target": 410.79,
+          "entry": 346.57,
+          "stop": 324.79,
+          "target": 404.65,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "MSFT",
-      "atr": 16.09,
+      "atr": 15.75,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 475.46,
-          "stop": 459.37,
-          "target": 499.59,
+          "entry": 467.85,
+          "stop": 452.1,
+          "target": 491.48,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 475.46,
-          "stop": 451.32,
-          "target": 523.73,
+          "entry": 467.85,
+          "stop": 444.23,
+          "target": 515.1,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 475.46,
-          "stop": 427.19,
-          "target": 604.18,
+          "entry": 467.85,
+          "stop": 420.6,
+          "target": 593.85,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "NVDA",
-      "atr": 14.27,
+      "atr": 12.77,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 156.67,
-          "stop": 170.94,
-          "target": 135.26,
+          "entry": 148.13,
+          "stop": 160.9,
+          "target": 128.97,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 156.67,
-          "stop": 178.07,
-          "target": 113.86,
+          "entry": 148.13,
+          "stop": 167.28,
+          "target": 109.82,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 156.67,
-          "stop": 199.48,
-          "target": 42.51,
+          "entry": 148.13,
+          "stop": 186.44,
+          "target": 45.97,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "AMZN",
-      "atr": 10.56,
+      "atr": 10.32,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 262.48,
-          "stop": 251.92,
-          "target": 278.32,
+          "entry": 257.2,
+          "stop": 246.88,
+          "target": 272.68,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 262.48,
-          "stop": 246.64,
-          "target": 294.16,
+          "entry": 257.2,
+          "stop": 241.72,
+          "target": 288.16,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 262.48,
-          "stop": 230.8,
-          "target": 346.96,
+          "entry": 257.2,
+          "stop": 226.24,
+          "target": 339.76,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "GOOGL",
-      "atr": 12.48,
+      "atr": 12.09,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 299.98,
-          "stop": 312.46,
-          "target": 281.26,
+          "entry": 290.18,
+          "stop": 302.27,
+          "target": 272.05,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 299.98,
-          "stop": 318.7,
-          "target": 262.54,
+          "entry": 290.18,
+          "stop": 308.31,
+          "target": 253.91,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 299.98,
-          "stop": 337.42,
-          "target": 200.14,
+          "entry": 290.18,
+          "stop": 326.45,
+          "target": 193.46,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "GOOG",
-      "atr": 11.93,
+      "atr": 11.6,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 296.6,
-          "stop": 308.53,
-          "target": 278.71,
+          "entry": 286.73,
+          "stop": 298.33,
+          "target": 269.33,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 296.6,
-          "stop": 314.5,
-          "target": 260.81,
+          "entry": 286.73,
+          "stop": 304.13,
+          "target": 251.93,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 296.6,
-          "stop": 332.39,
-          "target": 201.16,
+          "entry": 286.73,
+          "stop": 321.53,
+          "target": 193.93,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "META",
-      "atr": 24.18,
+      "atr": 24.72,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 647.97,
-          "stop": 623.79,
-          "target": 684.24,
+          "entry": 627.29,
+          "stop": 602.57,
+          "target": 664.37,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 647.97,
-          "stop": 611.7,
-          "target": 720.51,
+          "entry": 627.29,
+          "stop": 590.21,
+          "target": 701.45,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 647.97,
-          "stop": 575.43,
-          "target": 841.41,
+          "entry": 627.29,
+          "stop": 553.13,
+          "target": 825.05,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "TSLA",
-      "atr": 19.82,
+      "atr": 19.05,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.46,
-          "stop": 404.64,
-          "target": 454.19,
+          "entry": 423.9,
+          "stop": 404.85,
+          "target": 452.47,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.46,
-          "stop": 394.73,
-          "target": 483.92,
+          "entry": 423.9,
+          "stop": 395.32,
+          "target": 481.05,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.46,
-          "stop": 365.0,
-          "target": 583.02,
+          "entry": 423.9,
+          "stop": 366.75,
+          "target": 576.3,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "AVGO",
-      "atr": 21.88,
+      "atr": 19.49,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 341.86,
-          "stop": 363.74,
-          "target": 309.04,
+          "entry": 339.67,
+          "stop": 359.16,
+          "target": 310.44,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 341.86,
-          "stop": 374.68,
-          "target": 276.22,
+          "entry": 339.67,
+          "stop": 368.91,
+          "target": 281.2,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 341.86,
-          "stop": 407.5,
-          "target": 166.82,
+          "entry": 339.67,
+          "stop": 398.14,
+          "target": 183.75,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "LLY",
-      "atr": 36.88,
+      "atr": 37.72,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1376.94,
-          "stop": 1340.06,
-          "target": 1432.26,
+          "entry": 1398.17,
+          "stop": 1360.45,
+          "target": 1454.75,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1376.94,
-          "stop": 1321.62,
-          "target": 1487.58,
+          "entry": 1398.17,
+          "stop": 1341.59,
+          "target": 1511.33,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1376.94,
-          "stop": 1266.3,
-          "target": 1671.98,
+          "entry": 1398.17,
+          "stop": 1285.01,
+          "target": 1699.93,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "JPM",
-      "atr": 7.39,
+      "atr": 7.73,
       "buckets": {
         "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 324.11,
-          "stop": 316.72,
-          "target": 335.19,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 319.23,
+          "stop": 326.96,
+          "target": 307.63,
           "rr": 1.5
         },
         "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 324.11,
-          "stop": 313.03,
-          "target": 346.28,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 319.23,
+          "stop": 330.83,
+          "target": 296.04,
           "rr": 2.0
         },
         "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 324.11,
-          "stop": 301.94,
-          "target": 383.23,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 319.23,
+          "stop": 342.42,
+          "target": 257.39,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "V",
-      "atr": 8.73,
+      "atr": 8.66,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.97,
-          "stop": 416.24,
-          "target": 438.07,
+          "entry": 427.73,
+          "stop": 419.07,
+          "target": 440.72,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.97,
-          "stop": 411.88,
-          "target": 451.16,
+          "entry": 427.73,
+          "stop": 414.74,
+          "target": 453.71,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 424.97,
-          "stop": 398.78,
-          "target": 494.81,
+          "entry": 427.73,
+          "stop": 401.75,
+          "target": 497.01,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "MA",
-      "atr": 13.51,
+      "atr": 13.48,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 661.42,
-          "stop": 647.91,
-          "target": 681.68,
+          "entry": 660.75,
+          "stop": 647.27,
+          "target": 680.97,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 661.42,
-          "stop": 641.15,
-          "target": 701.95,
+          "entry": 660.75,
+          "stop": 640.53,
+          "target": 701.19,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 661.42,
-          "stop": 620.89,
-          "target": 769.5,
+          "entry": 660.75,
+          "stop": 620.31,
+          "target": 768.59,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "WMT",
-      "atr": 2.84,
+      "atr": 2.8,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 127.35,
-          "stop": 124.51,
-          "target": 131.61,
+          "entry": 126.17,
+          "stop": 123.37,
+          "target": 130.37,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 127.35,
-          "stop": 123.09,
-          "target": 135.87,
+          "entry": 126.17,
+          "stop": 121.97,
+          "target": 134.57,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 127.35,
-          "stop": 118.83,
-          "target": 150.07,
+          "entry": 126.17,
+          "stop": 117.77,
+          "target": 148.57,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "XOM",
-      "atr": 3.48,
+      "atr": 3.41,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 162.11,
-          "stop": 158.63,
-          "target": 167.33,
+          "entry": 161.91,
+          "stop": 158.5,
+          "target": 167.03,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 162.11,
-          "stop": 156.89,
-          "target": 172.55,
+          "entry": 161.91,
+          "stop": 156.79,
+          "target": 172.14,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 162.11,
-          "stop": 151.67,
-          "target": 189.95,
+          "entry": 161.91,
+          "stop": 151.68,
+          "target": 189.19,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ORCL",
-      "atr": 7.77,
+      "atr": 6.96,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 109.23,
-          "stop": 117.0,
-          "target": 97.58,
+          "entry": 105.18,
+          "stop": 112.14,
+          "target": 94.74,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 109.23,
-          "stop": 120.89,
-          "target": 85.92,
+          "entry": 105.18,
+          "stop": 115.62,
+          "target": 84.3,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 109.23,
-          "stop": 132.54,
-          "target": 47.07,
+          "entry": 105.18,
+          "stop": 126.06,
+          "target": 49.5,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "NFLX",
-      "atr": 1.95,
+      "atr": 1.88,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 61.02,
-          "stop": 62.97,
-          "target": 58.1,
+          "entry": 59.12,
+          "stop": 61.0,
+          "target": 56.3,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 61.02,
-          "stop": 63.95,
-          "target": 55.17,
+          "entry": 59.12,
+          "stop": 61.94,
+          "target": 53.48,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 61.02,
-          "stop": 66.87,
-          "target": 45.42,
+          "entry": 59.12,
+          "stop": 64.76,
+          "target": 44.08,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "COST",
-      "atr": 17.26,
+      "atr": 17.17,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1077.06,
-          "stop": 1059.8,
-          "target": 1102.95,
+          "entry": 1103.09,
+          "stop": 1085.92,
+          "target": 1128.85,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1077.06,
-          "stop": 1051.17,
-          "target": 1128.84,
+          "entry": 1103.09,
+          "stop": 1077.33,
+          "target": 1154.6,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 1077.06,
-          "stop": 1025.28,
-          "target": 1215.14,
+          "entry": 1103.09,
+          "stop": 1051.58,
+          "target": 1240.45,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "JNJ",
-      "atr": 6.19,
+      "atr": 6.05,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 265.81,
-          "stop": 259.62,
-          "target": 275.1,
+          "entry": 265.57,
+          "stop": 259.52,
+          "target": 274.64,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 265.81,
-          "stop": 256.52,
-          "target": 284.38,
+          "entry": 265.57,
+          "stop": 256.5,
+          "target": 283.72,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 265.81,
-          "stop": 247.24,
-          "target": 315.33,
+          "entry": 265.57,
+          "stop": 247.42,
+          "target": 313.97,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "PG",
-      "atr": 2.77,
+      "atr": 2.66,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 172.02,
-          "stop": 169.25,
-          "target": 176.18,
+          "entry": 174.1,
+          "stop": 171.44,
+          "target": 178.09,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 172.02,
-          "stop": 167.87,
-          "target": 180.33,
+          "entry": 174.1,
+          "stop": 170.11,
+          "target": 182.08,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 172.02,
-          "stop": 163.71,
-          "target": 194.18,
+          "entry": 174.1,
+          "stop": 166.12,
+          "target": 195.38,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "HD",
-      "atr": 8.92,
+      "atr": 8.64,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 355.28,
-          "stop": 346.36,
-          "target": 368.66,
+          "entry": 353.5,
+          "stop": 344.86,
+          "target": 366.46,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 355.28,
-          "stop": 341.9,
-          "target": 382.04,
+          "entry": 353.5,
+          "stop": 340.54,
+          "target": 379.42,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 355.28,
-          "stop": 328.52,
-          "target": 426.64,
+          "entry": 353.5,
+          "stop": 327.58,
+          "target": 422.62,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ABBV",
-      "atr": 6.87,
+      "atr": 6.63,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 284.83,
-          "stop": 277.96,
-          "target": 295.13,
+          "entry": 286.73,
+          "stop": 280.1,
+          "target": 296.68,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 284.83,
-          "stop": 274.52,
-          "target": 305.44,
+          "entry": 286.73,
+          "stop": 276.79,
+          "target": 306.62,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 284.83,
-          "stop": 264.22,
-          "target": 339.79,
+          "entry": 286.73,
+          "stop": 266.84,
+          "target": 339.77,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "BAC",
-      "atr": 1.05,
+      "atr": 1.13,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 48.7,
-          "stop": 49.75,
-          "target": 47.12,
+          "entry": 47.53,
+          "stop": 48.66,
+          "target": 45.84,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 48.7,
-          "stop": 50.28,
-          "target": 45.55,
+          "entry": 47.53,
+          "stop": 49.23,
+          "target": 44.14,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 48.7,
-          "stop": 51.85,
-          "target": 40.3,
+          "entry": 47.53,
+          "stop": 50.92,
+          "target": 38.49,
           "rr": 2.7
         }
       }
@@ -2357,41 +2357,767 @@
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 93.98,
-          "stop": 92.17,
-          "target": 96.7,
+          "entry": 94.93,
+          "stop": 93.12,
+          "target": 97.65,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 93.98,
-          "stop": 91.27,
-          "target": 99.41,
+          "entry": 94.93,
+          "stop": 92.22,
+          "target": 100.36,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 93.98,
-          "stop": 88.55,
-          "target": 108.46,
+          "entry": 94.93,
+          "stop": 89.5,
+          "target": 109.41,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CRM",
-      "atr": 8.12,
+      "atr": 9.53,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 194.49,
-          "stop": 202.61,
+          "entry": 172.43,
+          "stop": 181.96,
+          "target": 158.14,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 172.43,
+          "stop": 186.72,
+          "target": 143.84,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 172.43,
+          "stop": 201.02,
+          "target": 96.19,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "atr": 8.5,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 217.0,
+          "stop": 225.5,
+          "target": 204.25,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 217.0,
+          "stop": 229.75,
+          "target": 191.5,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 217.0,
+          "stop": 242.5,
+          "target": 149.0,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "AMD",
+      "atr": 42.66,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 476.7,
+          "stop": 434.04,
+          "target": 540.69,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 476.7,
+          "stop": 412.71,
+          "target": 604.68,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 476.7,
+          "stop": 348.72,
+          "target": 817.98,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "atr": 9.13,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 165.18,
+          "stop": 174.31,
+          "target": 151.49,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 165.18,
+          "stop": 178.88,
+          "target": 137.79,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 165.18,
+          "stop": 192.57,
+          "target": 92.14,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "TXN",
+      "atr": 17.31,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 288.6,
+          "stop": 271.29,
+          "target": 314.56,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 288.6,
+          "stop": 262.64,
+          "target": 340.53,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 288.6,
+          "stop": 236.67,
+          "target": 427.08,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "AMGN",
+      "atr": 12.57,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 481.57,
+          "stop": 469.0,
+          "target": 500.43,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 481.57,
+          "stop": 462.71,
+          "target": 519.28,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 481.57,
+          "stop": 443.86,
+          "target": 582.13,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "INTU",
+      "atr": 14.04,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 266.63,
+          "stop": 280.67,
+          "target": 245.57,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 266.63,
+          "stop": 287.69,
+          "target": 224.51,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 266.63,
+          "stop": 308.75,
+          "target": 154.31,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "LOW",
+      "atr": 5.95,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 238.51,
+          "stop": 232.56,
+          "target": 247.44,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 238.51,
+          "stop": 229.58,
+          "target": 256.36,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 238.51,
+          "stop": 220.66,
+          "target": 286.11,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "SPGI",
+      "atr": 10.67,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 458.45,
+          "stop": 447.78,
+          "target": 474.45,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 458.45,
+          "stop": 442.44,
+          "target": 490.46,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 458.45,
+          "stop": 426.44,
+          "target": 543.81,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "CAT",
+      "atr": 25.39,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 596.6,
+          "stop": 621.99,
+          "target": 558.51,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 596.6,
+          "stop": 634.69,
+          "target": 520.43,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 596.6,
+          "stop": 672.77,
+          "target": 393.48,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "GE",
+      "atr": 9.03,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 337.86,
+          "stop": 328.83,
+          "target": 351.41,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 337.86,
+          "stop": 324.31,
+          "target": 364.95,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 337.86,
+          "stop": 310.77,
+          "target": 410.1,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "BKNG",
+      "atr": 4.87,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 148.25,
+          "stop": 153.12,
+          "target": 140.94,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 148.25,
+          "stop": 155.56,
+          "target": 133.64,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 148.25,
+          "stop": 162.86,
+          "target": 109.29,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "TMO",
+      "atr": 17.86,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 702.39,
+          "stop": 684.53,
+          "target": 729.18,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 702.39,
+          "stop": 675.6,
+          "target": 755.97,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 702.39,
+          "stop": 648.81,
+          "target": 845.27,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "SCHW",
+      "atr": 2.25,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 91.09,
+          "stop": 93.34,
+          "target": 87.72,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 91.09,
+          "stop": 94.47,
+          "target": 84.34,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 91.09,
+          "stop": 97.84,
+          "target": 73.09,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "PGR",
+      "atr": 5.15,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 226.85,
+          "stop": 221.7,
+          "target": 234.57,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 226.85,
+          "stop": 219.12,
+          "target": 242.3,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 226.85,
+          "stop": 211.4,
+          "target": 268.05,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "GILD",
+      "atr": 4.11,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 174.27,
+          "stop": 170.16,
+          "target": 180.44,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 174.27,
+          "stop": 168.11,
+          "target": 186.6,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 174.27,
+          "stop": 161.94,
+          "target": 207.15,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "VRTX",
+      "atr": 19.91,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 534.8,
+          "stop": 514.89,
+          "target": 564.66,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 534.8,
+          "stop": 504.93,
+          "target": 594.53,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 534.8,
+          "stop": 475.07,
+          "target": 694.08,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "HON",
+      "atr": 6.96,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 234.86,
+          "stop": 227.9,
+          "target": 245.3,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 234.86,
+          "stop": 224.42,
+          "target": 255.74,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 234.86,
+          "stop": 213.98,
+          "target": 290.54,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "DE",
+      "atr": 23.68,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 662.97,
+          "stop": 639.29,
+          "target": 698.49,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 662.97,
+          "stop": 627.45,
+          "target": 734.01,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 662.97,
+          "stop": 591.93,
+          "target": 852.41,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "SYK",
+      "atr": 9.47,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 310.19,
+          "stop": 319.66,
+          "target": 295.99,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 310.19,
+          "stop": 324.39,
+          "target": 281.78,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 310.19,
+          "stop": 338.6,
+          "target": 234.43,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "PANW",
+      "atr": 26.08,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 464.49,
+          "stop": 438.41,
+          "target": 503.61,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 464.49,
+          "stop": 425.37,
+          "target": 542.73,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 464.49,
+          "stop": 386.25,
+          "target": 673.13,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "ANET",
+      "atr": 13.22,
+      "buckets": {
+        "intraday": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 198.9,
+          "stop": 185.68,
+          "target": 218.73,
+          "rr": 1.5
+        },
+        "swing": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 198.9,
+          "stop": 179.07,
+          "target": 238.56,
+          "rr": 2.0
+        },
+        "long_term": {
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 198.9,
+          "stop": 159.24,
+          "target": 304.66,
+          "rr": 2.7
+        }
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "atr": 15.83,
+      "buckets": {
+        "intraday": {
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 206.06,
+          "stop": 221.89,
           "target": 182.31,
           "rr": 1.5
         },
@@ -2399,2144 +3125,1418 @@
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 194.49,
-          "stop": 206.67,
-          "target": 170.13,
+          "entry": 206.06,
+          "stop": 229.81,
+          "target": 158.57,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 194.49,
-          "stop": 218.85,
-          "target": 129.53,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "ADBE",
-      "atr": 8.37,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 223.14,
-          "stop": 231.51,
-          "target": 210.58,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 223.14,
-          "stop": 235.69,
-          "target": 198.03,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 223.14,
-          "stop": 248.25,
-          "target": 156.18,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "AMD",
-      "atr": 46.41,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 463.7,
-          "stop": 417.29,
-          "target": 533.31,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 463.7,
-          "stop": 394.08,
-          "target": 602.93,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 463.7,
-          "stop": 324.47,
-          "target": 834.98,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "QCOM",
-      "atr": 9.86,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 170.67,
-          "stop": 160.81,
-          "target": 185.46,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 170.67,
-          "stop": 155.88,
-          "target": 200.25,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 170.67,
-          "stop": 141.09,
-          "target": 249.55,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "TXN",
-      "atr": 17.81,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 295.0,
-          "stop": 277.19,
-          "target": 321.71,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 295.0,
-          "stop": 268.29,
-          "target": 348.43,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 295.0,
-          "stop": 241.57,
-          "target": 437.48,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "AMGN",
-      "atr": 11.98,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 466.63,
-          "stop": 454.65,
-          "target": 484.6,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 466.63,
-          "stop": 448.66,
-          "target": 502.57,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 466.63,
-          "stop": 430.69,
-          "target": 562.47,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "INTU",
-      "atr": 13.7,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 273.72,
-          "stop": 287.42,
-          "target": 253.17,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 273.72,
-          "stop": 294.27,
-          "target": 232.62,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 273.72,
-          "stop": 314.82,
-          "target": 164.12,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "LOW",
-      "atr": 6.24,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 236.7,
-          "stop": 230.46,
-          "target": 246.06,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 236.7,
-          "stop": 227.34,
-          "target": 255.42,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 236.7,
-          "stop": 217.98,
-          "target": 286.62,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "SPGI",
-      "atr": 9.92,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 460.46,
-          "stop": 450.54,
-          "target": 475.34,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 460.46,
-          "stop": 445.58,
-          "target": 490.22,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 460.46,
-          "stop": 430.7,
-          "target": 539.82,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "CAT",
-      "atr": 26.83,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 590.01,
-          "stop": 616.84,
-          "target": 549.76,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 590.01,
-          "stop": 630.25,
-          "target": 509.52,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 590.01,
-          "stop": 670.5,
-          "target": 375.37,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "GE",
-      "atr": 9.77,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 337.01,
-          "stop": 327.24,
-          "target": 351.66,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 337.01,
-          "stop": 322.36,
-          "target": 366.32,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 337.01,
-          "stop": 307.7,
-          "target": 415.17,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "BKNG",
-      "atr": 5.06,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 150.78,
-          "stop": 155.84,
-          "target": 143.19,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 150.78,
-          "stop": 158.37,
-          "target": 135.6,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 150.78,
-          "stop": 165.96,
-          "target": 110.3,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "TMO",
-      "atr": 17.45,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 676.96,
-          "stop": 659.51,
-          "target": 703.13,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 676.96,
-          "stop": 650.79,
-          "target": 729.31,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 676.96,
-          "stop": 624.61,
-          "target": 816.56,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "SCHW",
-      "atr": 2.18,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 93.5,
-          "stop": 95.68,
-          "target": 90.23,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 93.5,
-          "stop": 96.77,
-          "target": 86.96,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 93.5,
-          "stop": 100.04,
-          "target": 76.06,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "PGR",
-      "atr": 5.29,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 226.57,
-          "stop": 221.28,
-          "target": 234.5,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 226.57,
-          "stop": 218.63,
-          "target": 242.44,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 226.57,
-          "stop": 210.7,
-          "target": 268.89,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "GILD",
-      "atr": 4.17,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 174.36,
-          "stop": 170.19,
-          "target": 180.62,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 174.36,
-          "stop": 168.11,
-          "target": 186.87,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 174.36,
-          "stop": 161.85,
-          "target": 207.72,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "VRTX",
-      "atr": 19.41,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 519.73,
-          "stop": 500.32,
-          "target": 548.85,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 519.73,
-          "stop": 490.62,
-          "target": 577.96,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 519.73,
-          "stop": 461.5,
-          "target": 675.01,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "HON",
-      "atr": 6.83,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 233.86,
-          "stop": 227.03,
-          "target": 244.11,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 233.86,
-          "stop": 223.62,
-          "target": 254.35,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 233.86,
-          "stop": 213.37,
-          "target": 288.5,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "DE",
-      "atr": 23.28,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 653.14,
-          "stop": 629.86,
-          "target": 688.06,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 653.14,
-          "stop": 618.22,
-          "target": 722.98,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 653.14,
-          "stop": 583.3,
-          "target": 839.38,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "SYK",
-      "atr": 10.2,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 315.59,
-          "stop": 325.79,
-          "target": 300.29,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 315.59,
-          "stop": 330.89,
-          "target": 284.99,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 315.59,
-          "stop": 346.19,
-          "target": 233.99,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "PANW",
-      "atr": 22.57,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 397.57,
-          "stop": 375.0,
-          "target": 431.43,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 397.57,
-          "stop": 363.71,
-          "target": 465.28,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 397.57,
-          "stop": 329.86,
-          "target": 578.13,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "ANET",
-      "atr": 14.34,
-      "buckets": {
-        "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 195.71,
-          "stop": 181.37,
-          "target": 217.22,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 195.71,
-          "stop": 174.2,
-          "target": 238.73,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 195.71,
-          "stop": 152.69,
-          "target": 310.43,
-          "rr": 2.7
-        }
-      }
-    },
-    {
-      "ticker": "LRCX",
-      "atr": 16.77,
-      "buckets": {
-        "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 207.14,
-          "stop": 223.91,
-          "target": 181.98,
-          "rr": 1.5
-        },
-        "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 207.14,
-          "stop": 232.29,
-          "target": 156.83,
-          "rr": 2.0
-        },
-        "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 207.14,
-          "stop": 257.45,
-          "target": 72.98,
+          "entry": 206.06,
+          "stop": 253.55,
+          "target": 79.42,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "MU",
-      "atr": 70.41,
+      "atr": 65.7,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 731.58,
-          "stop": 801.99,
-          "target": 625.97,
+          "entry": 748.33,
+          "stop": 814.03,
+          "target": 649.78,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 731.58,
-          "stop": 837.2,
-          "target": 520.35,
+          "entry": 748.33,
+          "stop": 846.88,
+          "target": 551.23,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 731.58,
-          "stop": 942.81,
-          "target": 168.3,
+          "entry": 748.33,
+          "stop": 945.43,
+          "target": 222.73,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ADP",
-      "atr": 5.79,
+      "atr": 5.88,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 312.42,
-          "stop": 306.63,
-          "target": 321.11,
+          "entry": 311.49,
+          "stop": 305.61,
+          "target": 320.31,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 312.42,
-          "stop": 303.74,
-          "target": 329.79,
+          "entry": 311.49,
+          "stop": 302.67,
+          "target": 329.13,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 312.42,
-          "stop": 295.05,
-          "target": 358.74,
+          "entry": 311.49,
+          "stop": 293.85,
+          "target": 358.53,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "DKNG",
-      "atr": 0.99,
+      "atr": 0.92,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 17.7,
-          "stop": 18.69,
-          "target": 16.21,
+          "entry": 17.08,
+          "stop": 18.0,
+          "target": 15.7,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 17.7,
-          "stop": 19.18,
-          "target": 14.73,
+          "entry": 17.08,
+          "stop": 18.46,
+          "target": 14.32,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 17.7,
-          "stop": 20.67,
-          "target": 9.78,
+          "entry": 17.08,
+          "stop": 19.84,
+          "target": 9.72,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "RDDT",
-      "atr": 5.48,
+      "atr": 4.83,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 98.8,
-          "stop": 104.28,
-          "target": 90.58,
+          "entry": 94.62,
+          "stop": 99.45,
+          "target": 87.38,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 98.8,
-          "stop": 107.02,
-          "target": 82.36,
+          "entry": 94.62,
+          "stop": 101.87,
+          "target": 80.13,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 98.8,
-          "stop": 115.24,
-          "target": 54.96,
+          "entry": 94.62,
+          "stop": 109.11,
+          "target": 55.98,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CELH",
-      "atr": 1.76,
+      "atr": 1.97,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 32.61,
-          "stop": 30.85,
-          "target": 35.25,
+          "entry": 32.35,
+          "stop": 30.38,
+          "target": 35.3,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 32.61,
-          "stop": 29.97,
-          "target": 37.89,
+          "entry": 32.35,
+          "stop": 29.4,
+          "target": 38.26,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 32.61,
-          "stop": 27.33,
-          "target": 46.69,
+          "entry": 32.35,
+          "stop": 26.44,
+          "target": 48.11,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ARM",
-      "atr": 17.21,
+      "atr": 15.19,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 179.48,
-          "stop": 196.69,
-          "target": 153.66,
+          "entry": 176.4,
+          "stop": 191.59,
+          "target": 153.62,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 179.48,
-          "stop": 205.29,
-          "target": 127.85,
+          "entry": 176.4,
+          "stop": 199.19,
+          "target": 130.83,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 179.48,
-          "stop": 231.11,
-          "target": 41.8,
+          "entry": 176.4,
+          "stop": 221.97,
+          "target": 54.88,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "APP",
-      "atr": 23.92,
+      "atr": 24.24,
       "buckets": {
         "intraday": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 427.82,
-          "stop": 403.9,
-          "target": 463.7,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 399.32,
+          "stop": 423.56,
+          "target": 362.96,
           "rr": 1.5
         },
         "swing": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 427.82,
-          "stop": 391.94,
-          "target": 499.58,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 399.32,
+          "stop": 435.68,
+          "target": 326.6,
           "rr": 2.0
         },
         "long_term": {
-          "direction": "long",
-          "action": "BUY",
-          "exit_action": "SELL",
-          "entry": 427.82,
-          "stop": 356.06,
-          "target": 619.18,
+          "direction": "short",
+          "action": "SELL/SHORT",
+          "exit_action": "BUY/COVER",
+          "entry": 399.32,
+          "stop": 472.04,
+          "target": 205.4,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "SOFI",
-      "atr": 0.75,
+      "atr": 0.72,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 13.85,
-          "stop": 14.6,
-          "target": 12.72,
+          "entry": 13.52,
+          "stop": 14.24,
+          "target": 12.44,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 13.85,
-          "stop": 14.97,
-          "target": 11.6,
+          "entry": 13.52,
+          "stop": 14.6,
+          "target": 11.36,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 13.85,
-          "stop": 16.1,
-          "target": 7.85,
+          "entry": 13.52,
+          "stop": 15.68,
+          "target": 7.76,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "HOOD",
-      "atr": 4.97,
+      "atr": 4.99,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 73.83,
-          "stop": 78.8,
-          "target": 66.38,
+          "entry": 72.07,
+          "stop": 77.06,
+          "target": 64.58,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 73.83,
-          "stop": 81.28,
-          "target": 58.92,
+          "entry": 72.07,
+          "stop": 79.55,
+          "target": 57.1,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 73.83,
-          "stop": 88.74,
-          "target": 34.07,
+          "entry": 72.07,
+          "stop": 87.04,
+          "target": 32.15,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CAVA",
-      "atr": 2.83,
+      "atr": 2.8,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 57.78,
-          "stop": 60.61,
-          "target": 53.54,
+          "entry": 60.5,
+          "stop": 63.3,
+          "target": 56.3,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 57.78,
-          "stop": 62.02,
-          "target": 49.29,
+          "entry": 60.5,
+          "stop": 64.7,
+          "target": 52.1,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 57.78,
-          "stop": 66.27,
-          "target": 35.14,
+          "entry": 60.5,
+          "stop": 68.9,
+          "target": 38.1,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "RKLB",
-      "atr": 4.97,
+      "atr": 4.66,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 58.19,
-          "stop": 63.16,
-          "target": 50.73,
+          "entry": 59.42,
+          "stop": 64.08,
+          "target": 52.43,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 58.19,
-          "stop": 65.64,
-          "target": 43.28,
+          "entry": 59.42,
+          "stop": 66.41,
+          "target": 45.44,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 58.19,
-          "stop": 73.1,
-          "target": 18.43,
+          "entry": 59.42,
+          "stop": 73.4,
+          "target": 22.14,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "PLTR",
-      "atr": 9.5,
+      "atr": 9.24,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 180.55,
-          "stop": 171.05,
-          "target": 194.8,
+          "entry": 182.61,
+          "stop": 173.37,
+          "target": 196.47,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 180.55,
-          "stop": 166.3,
-          "target": 209.05,
+          "entry": 182.61,
+          "stop": 168.75,
+          "target": 210.33,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 180.55,
-          "stop": 152.05,
-          "target": 256.55,
+          "entry": 182.61,
+          "stop": 154.89,
+          "target": 256.53,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "UBER",
-      "atr": 2.41,
+      "atr": 2.36,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 65.96,
-          "stop": 68.37,
-          "target": 62.34,
+          "entry": 64.12,
+          "stop": 66.48,
+          "target": 60.58,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 65.96,
-          "stop": 69.57,
-          "target": 58.73,
+          "entry": 64.12,
+          "stop": 67.66,
+          "target": 57.04,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 65.96,
-          "stop": 73.19,
-          "target": 46.68,
+          "entry": 64.12,
+          "stop": 71.2,
+          "target": 45.24,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "LYFT",
-      "atr": 0.88,
+      "atr": 0.84,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 17.34,
-          "stop": 16.46,
-          "target": 18.66,
+          "entry": 16.85,
+          "stop": 16.01,
+          "target": 18.11,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 17.34,
-          "stop": 16.02,
-          "target": 19.98,
+          "entry": 16.85,
+          "stop": 15.59,
+          "target": 19.37,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 17.34,
-          "stop": 14.7,
-          "target": 24.38,
+          "entry": 16.85,
+          "stop": 14.33,
+          "target": 23.57,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "FSLR",
-      "atr": 8.64,
+      "atr": 8.18,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 155.66,
-          "stop": 164.3,
-          "target": 142.7,
+          "entry": 152.85,
+          "stop": 161.03,
+          "target": 140.58,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 155.66,
-          "stop": 168.62,
-          "target": 129.74,
+          "entry": 152.85,
+          "stop": 165.12,
+          "target": 128.31,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 155.66,
-          "stop": 181.58,
-          "target": 86.54,
+          "entry": 152.85,
+          "stop": 177.39,
+          "target": 87.41,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "WING",
-      "atr": 9.77,
+      "atr": 9.87,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 159.19,
-          "stop": 149.42,
-          "target": 173.84,
+          "entry": 163.29,
+          "stop": 153.42,
+          "target": 178.09,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 159.19,
-          "stop": 144.53,
-          "target": 188.5,
+          "entry": 163.29,
+          "stop": 148.48,
+          "target": 192.9,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 159.19,
-          "stop": 129.88,
-          "target": 237.35,
+          "entry": 163.29,
+          "stop": 133.68,
+          "target": 242.25,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "EME",
-      "atr": 28.38,
+      "atr": 27.37,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 676.87,
-          "stop": 705.25,
-          "target": 634.3,
+          "entry": 693.14,
+          "stop": 720.51,
+          "target": 652.09,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 676.87,
-          "stop": 719.44,
-          "target": 591.73,
+          "entry": 693.14,
+          "stop": 734.19,
+          "target": 611.03,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 676.87,
-          "stop": 762.01,
-          "target": 449.83,
+          "entry": 693.14,
+          "stop": 775.25,
+          "target": 474.18,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "DUOL",
-      "atr": 9.32,
+      "atr": 8.99,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 158.54,
-          "stop": 149.22,
-          "target": 172.52,
+          "entry": 146.46,
+          "stop": 137.47,
+          "target": 159.94,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 158.54,
-          "stop": 144.56,
-          "target": 186.5,
+          "entry": 146.46,
+          "stop": 132.98,
+          "target": 173.43,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 158.54,
-          "stop": 130.58,
-          "target": 233.1,
+          "entry": 146.46,
+          "stop": 119.49,
+          "target": 218.38,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "PINS",
-      "atr": 1.04,
+      "atr": 1.06,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 21.29,
-          "stop": 20.25,
-          "target": 22.85,
+          "entry": 21.16,
+          "stop": 20.1,
+          "target": 22.75,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 21.29,
-          "stop": 19.73,
-          "target": 24.41,
+          "entry": 21.16,
+          "stop": 19.57,
+          "target": 24.34,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 21.29,
-          "stop": 18.17,
-          "target": 29.61,
+          "entry": 21.16,
+          "stop": 17.98,
+          "target": 29.64,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "BROS",
-      "atr": 1.65,
+      "atr": 1.59,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 36.63,
-          "stop": 38.28,
-          "target": 34.16,
+          "entry": 35.82,
+          "stop": 37.41,
+          "target": 33.44,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 36.63,
-          "stop": 39.11,
-          "target": 31.68,
+          "entry": 35.82,
+          "stop": 38.2,
+          "target": 31.05,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 36.63,
-          "stop": 41.58,
-          "target": 23.43,
+          "entry": 35.82,
+          "stop": 40.59,
+          "target": 23.1,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ELF",
-      "atr": 5.87,
+      "atr": 5.92,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 119.88,
-          "stop": 114.01,
-          "target": 128.69,
+          "entry": 123.17,
+          "stop": 117.25,
+          "target": 132.05,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 119.88,
-          "stop": 111.07,
-          "target": 137.49,
+          "entry": 123.17,
+          "stop": 114.29,
+          "target": 140.93,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 119.88,
-          "stop": 102.27,
-          "target": 166.84,
+          "entry": 123.17,
+          "stop": 105.41,
+          "target": 170.53,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "FTAI",
-      "atr": 11.07,
+      "atr": 10.67,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 175.71,
-          "stop": 186.78,
-          "target": 159.11,
+          "entry": 182.4,
+          "stop": 193.07,
+          "target": 166.4,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 175.71,
-          "stop": 192.31,
-          "target": 142.5,
+          "entry": 182.4,
+          "stop": 198.41,
+          "target": 150.39,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 175.71,
-          "stop": 208.92,
-          "target": 87.15,
+          "entry": 182.4,
+          "stop": 214.41,
+          "target": 97.04,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ONON",
-      "atr": 1.31,
+      "atr": 1.2,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 31.24,
-          "stop": 32.55,
-          "target": 29.27,
+          "entry": 30.62,
+          "stop": 31.82,
+          "target": 28.82,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 31.24,
-          "stop": 33.2,
-          "target": 27.31,
+          "entry": 30.62,
+          "stop": 32.42,
+          "target": 27.02,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 31.24,
-          "stop": 35.17,
-          "target": 20.76,
+          "entry": 30.62,
+          "stop": 34.22,
+          "target": 21.02,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "HIMS",
-      "atr": 1.18,
+      "atr": 1.02,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 15.51,
-          "stop": 16.69,
-          "target": 13.74,
+          "entry": 14.97,
+          "stop": 15.99,
+          "target": 13.44,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 15.51,
-          "stop": 17.28,
-          "target": 11.97,
+          "entry": 14.97,
+          "stop": 16.5,
+          "target": 11.91,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 15.51,
-          "stop": 19.05,
-          "target": 6.07,
+          "entry": 14.97,
+          "stop": 18.03,
+          "target": 6.81,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CRDO",
-      "atr": 14.28,
+      "atr": 13.34,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 117.02,
-          "stop": 131.3,
-          "target": 95.6,
+          "entry": 113.47,
+          "stop": 126.81,
+          "target": 93.46,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 117.02,
-          "stop": 138.44,
-          "target": 74.18,
+          "entry": 113.47,
+          "stop": 133.48,
+          "target": 73.45,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 117.02,
-          "stop": 159.86,
-          "target": 2.78,
+          "entry": 113.47,
+          "stop": 153.49,
+          "target": 6.75,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ASTS",
-      "atr": 3.11,
+      "atr": 2.96,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 29.55,
-          "stop": 32.66,
-          "target": 24.89,
+          "entry": 30.25,
+          "stop": 33.21,
+          "target": 25.81,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 29.55,
-          "stop": 34.22,
-          "target": 20.22,
+          "entry": 30.25,
+          "stop": 34.69,
+          "target": 21.37,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 29.55,
-          "stop": 38.88,
-          "target": 4.67,
+          "entry": 30.25,
+          "stop": 39.13,
+          "target": 6.57,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "NXT",
-      "atr": 6.35,
+      "atr": 5.89,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 78.72,
-          "stop": 85.07,
-          "target": 69.19,
+          "entry": 78.39,
+          "stop": 84.28,
+          "target": 69.56,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 78.72,
-          "stop": 88.25,
-          "target": 59.67,
+          "entry": 78.39,
+          "stop": 87.22,
+          "target": 60.72,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 78.72,
-          "stop": 97.77,
-          "target": 27.92,
+          "entry": 78.39,
+          "stop": 96.06,
+          "target": 31.27,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "IONQ",
-      "atr": 2.61,
+      "atr": 2.68,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 27.89,
-          "stop": 30.5,
-          "target": 23.98,
+          "entry": 32.59,
+          "stop": 35.27,
+          "target": 28.57,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 27.89,
-          "stop": 31.8,
-          "target": 20.06,
+          "entry": 32.59,
+          "stop": 36.61,
+          "target": 24.55,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 27.89,
-          "stop": 35.72,
-          "target": 7.01,
+          "entry": 32.59,
+          "stop": 40.63,
+          "target": 11.15,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "RGTI",
-      "atr": 0.97,
+      "atr": 0.92,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 9.92,
-          "stop": 10.89,
-          "target": 8.46,
+          "entry": 11.33,
+          "stop": 12.25,
+          "target": 9.95,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 9.92,
-          "stop": 11.38,
-          "target": 7.01,
+          "entry": 11.33,
+          "stop": 12.71,
+          "target": 8.57,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 9.92,
-          "stop": 12.83,
-          "target": 2.16,
+          "entry": 11.33,
+          "stop": 14.09,
+          "target": 3.97,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "QBTS",
-      "atr": 0.84,
+      "atr": 0.88,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.8,
-          "stop": 9.64,
-          "target": 7.54,
+          "entry": 10.26,
+          "stop": 11.14,
+          "target": 8.94,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.8,
-          "stop": 10.06,
-          "target": 6.28,
+          "entry": 10.26,
+          "stop": 11.58,
+          "target": 7.62,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.8,
-          "stop": 11.32,
-          "target": 2.08,
+          "entry": 10.26,
+          "stop": 12.9,
+          "target": 3.22,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "SOUN",
-      "atr": 0.25,
+      "atr": 0.24,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.06,
-          "stop": 3.31,
-          "target": 2.69,
+          "entry": 3.12,
+          "stop": 3.36,
+          "target": 2.76,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.06,
-          "stop": 3.44,
-          "target": 2.31,
+          "entry": 3.12,
+          "stop": 3.48,
+          "target": 2.4,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.06,
-          "stop": 3.81,
-          "target": 1.06,
+          "entry": 3.12,
+          "stop": 3.84,
+          "target": 1.2,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "ACHR",
-      "atr": 0.34,
+      "atr": 0.3,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.51,
+          "entry": 3.55,
           "stop": 3.85,
-          "target": 3.0,
+          "target": 3.1,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.51,
-          "stop": 4.02,
-          "target": 2.49,
+          "entry": 3.55,
+          "stop": 4.0,
+          "target": 2.65,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.51,
-          "stop": 4.53,
-          "target": 0.79,
+          "entry": 3.55,
+          "stop": 4.45,
+          "target": 1.15,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "JOBY",
-      "atr": 0.36,
+      "atr": 0.34,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.09,
-          "stop": 4.45,
-          "target": 3.55,
+          "entry": 3.9,
+          "stop": 4.24,
+          "target": 3.39,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.09,
-          "stop": 4.63,
-          "target": 3.01,
+          "entry": 3.9,
+          "stop": 4.41,
+          "target": 2.88,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.09,
-          "stop": 5.17,
-          "target": 1.21,
+          "entry": 3.9,
+          "stop": 4.92,
+          "target": 1.18,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "LUNR",
-      "atr": 1.27,
+      "atr": 1.11,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 11.42,
-          "stop": 12.69,
-          "target": 9.52,
+          "entry": 11.28,
+          "stop": 12.39,
+          "target": 9.61,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 11.42,
-          "stop": 13.32,
-          "target": 7.61,
+          "entry": 11.28,
+          "stop": 12.95,
+          "target": 7.95,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 11.42,
-          "stop": 15.23,
-          "target": 1.26,
+          "entry": 11.28,
+          "stop": 14.61,
+          "target": 2.4,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "RDW",
-      "atr": 0.64,
+      "atr": 0.61,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.06,
-          "stop": 7.7,
-          "target": 6.1,
+          "entry": 7.27,
+          "stop": 7.88,
+          "target": 6.35,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.06,
-          "stop": 8.02,
-          "target": 5.14,
+          "entry": 7.27,
+          "stop": 8.18,
+          "target": 5.44,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.06,
-          "stop": 8.98,
-          "target": 1.94,
+          "entry": 7.27,
+          "stop": 9.1,
+          "target": 2.39,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "SATS",
-      "atr": 2.99,
+      "atr": 3.24,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 89.48,
-          "stop": 86.49,
-          "target": 93.97,
+          "entry": 86.49,
+          "stop": 83.25,
+          "target": 91.35,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 89.48,
-          "stop": 85.0,
-          "target": 98.45,
+          "entry": 86.49,
+          "stop": 81.63,
+          "target": 96.21,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 89.48,
-          "stop": 80.51,
-          "target": 113.4,
+          "entry": 86.49,
+          "stop": 76.77,
+          "target": 112.41,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "BKSY",
-      "atr": 1.86,
+      "atr": 1.78,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 18.64,
-          "stop": 20.5,
-          "target": 15.85,
+          "entry": 17.61,
+          "stop": 19.39,
+          "target": 14.94,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 18.64,
-          "stop": 21.43,
-          "target": 13.06,
+          "entry": 17.61,
+          "stop": 20.28,
+          "target": 12.27,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 18.64,
-          "stop": 24.22,
-          "target": 3.76,
+          "entry": 17.61,
+          "stop": 22.95,
+          "target": 3.37,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "AUR",
-      "atr": 0.27,
+      "atr": 0.26,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.18,
-          "stop": 4.45,
-          "target": 3.77,
+          "entry": 3.96,
+          "stop": 4.22,
+          "target": 3.57,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.18,
-          "stop": 4.58,
-          "target": 3.37,
+          "entry": 3.96,
+          "stop": 4.35,
+          "target": 3.18,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 4.18,
-          "stop": 4.99,
-          "target": 2.02,
+          "entry": 3.96,
+          "stop": 4.74,
+          "target": 1.88,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "LAZR",
-      "atr": 2.57,
+      "atr": 2.33,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 29.75,
-          "stop": 27.18,
-          "target": 33.6,
+          "entry": 30.6,
+          "stop": 28.27,
+          "target": 34.09,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 29.75,
-          "stop": 25.89,
-          "target": 37.46,
+          "entry": 30.6,
+          "stop": 27.11,
+          "target": 37.59,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 29.75,
-          "stop": 22.04,
-          "target": 50.31,
+          "entry": 30.6,
+          "stop": 23.61,
+          "target": 49.24,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "AEHR",
-      "atr": 6.65,
+      "atr": 6.01,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 54.02,
-          "stop": 60.67,
-          "target": 44.05,
+          "entry": 55.77,
+          "stop": 61.78,
+          "target": 46.76,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 54.02,
-          "stop": 64.0,
-          "target": 34.07,
+          "entry": 55.77,
+          "stop": 64.78,
+          "target": 37.74,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 54.02,
-          "stop": 73.97,
-          "target": 0.82,
+          "entry": 55.77,
+          "stop": 73.8,
+          "target": 7.69,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "BTDR",
-      "atr": 0.73,
+      "atr": 0.66,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.94,
-          "stop": 4.67,
-          "target": 2.84,
+          "entry": 3.64,
+          "stop": 4.3,
+          "target": 2.65,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.94,
-          "stop": 5.04,
-          "target": 1.75,
+          "entry": 3.64,
+          "stop": 4.63,
+          "target": 1.66,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.94,
-          "stop": 6.13,
-          "target": -1.9,
+          "entry": 3.64,
+          "stop": 5.62,
+          "target": -1.64,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CLSK",
-      "atr": 0.69,
+      "atr": 0.68,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 5.39,
-          "stop": 6.08,
-          "target": 4.35,
+          "entry": 5.45,
+          "stop": 6.13,
+          "target": 4.43,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 5.39,
-          "stop": 6.42,
-          "target": 3.32,
+          "entry": 5.45,
+          "stop": 6.47,
+          "target": 3.41,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 5.39,
-          "stop": 7.46,
-          "target": -0.13,
+          "entry": 5.45,
+          "stop": 7.49,
+          "target": 0.01,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "RIOT",
-      "atr": 1.62,
+      "atr": 1.58,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.89,
-          "stop": 18.27,
+          "entry": 19.95,
+          "stop": 18.37,
           "target": 22.32,
           "rr": 1.5
         },
@@ -4544,18 +4544,18 @@
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.89,
-          "stop": 17.46,
-          "target": 24.75,
+          "entry": 19.95,
+          "stop": 17.58,
+          "target": 24.69,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.89,
-          "stop": 15.03,
-          "target": 32.85,
+          "entry": 19.95,
+          "stop": 15.21,
+          "target": 32.59,
           "rr": 2.7
         }
       }
@@ -4568,225 +4568,225 @@
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 6.17,
-          "stop": 6.85,
-          "target": 5.15,
+          "entry": 5.74,
+          "stop": 6.42,
+          "target": 4.72,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 6.17,
-          "stop": 7.19,
-          "target": 4.13,
+          "entry": 5.74,
+          "stop": 6.76,
+          "target": 3.7,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 6.17,
-          "stop": 8.21,
-          "target": 0.73,
+          "entry": 5.74,
+          "stop": 7.78,
+          "target": 0.3,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "UPWK",
-      "atr": 0.45,
+      "atr": 0.46,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.91,
-          "stop": 8.36,
-          "target": 7.24,
+          "entry": 7.78,
+          "stop": 8.24,
+          "target": 7.09,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.91,
-          "stop": 8.59,
-          "target": 6.56,
+          "entry": 7.78,
+          "stop": 8.47,
+          "target": 6.4,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.91,
-          "stop": 9.26,
-          "target": 4.31,
+          "entry": 7.78,
+          "stop": 9.16,
+          "target": 4.1,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "FVRR",
-      "atr": 0.32,
+      "atr": 0.29,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.21,
-          "stop": 7.53,
-          "target": 6.73,
+          "entry": 7.15,
+          "stop": 7.44,
+          "target": 6.72,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.21,
-          "stop": 7.69,
-          "target": 6.25,
+          "entry": 7.15,
+          "stop": 7.58,
+          "target": 6.28,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.21,
-          "stop": 8.17,
-          "target": 4.65,
+          "entry": 7.15,
+          "stop": 8.02,
+          "target": 4.83,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "COUR",
-      "atr": 0.16,
+      "atr": 0.17,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.82,
-          "stop": 3.98,
-          "target": 3.58,
+          "entry": 3.94,
+          "stop": 4.11,
+          "target": 3.69,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.82,
-          "stop": 4.06,
-          "target": 3.34,
+          "entry": 3.94,
+          "stop": 4.2,
+          "target": 3.43,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 3.82,
-          "stop": 4.3,
-          "target": 2.54,
+          "entry": 3.94,
+          "stop": 4.45,
+          "target": 2.58,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "DNA",
-      "atr": 0.88,
+      "atr": 0.71,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.66,
-          "stop": 8.54,
-          "target": 6.34,
+          "entry": 8.12,
+          "stop": 8.83,
+          "target": 7.05,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.66,
-          "stop": 8.98,
-          "target": 5.02,
+          "entry": 8.12,
+          "stop": 9.18,
+          "target": 5.99,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.66,
-          "stop": 10.3,
-          "target": 0.62,
+          "entry": 8.12,
+          "stop": 10.25,
+          "target": 2.44,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "OUST",
-      "atr": 3.25,
+      "atr": 3.19,
       "buckets": {
         "intraday": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 33.04,
-          "stop": 36.29,
-          "target": 28.16,
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 33.59,
+          "stop": 30.4,
+          "target": 38.38,
           "rr": 1.5
         },
         "swing": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 33.04,
-          "stop": 37.91,
-          "target": 23.29,
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 33.59,
+          "stop": 28.81,
+          "target": 43.16,
           "rr": 2.0
         },
         "long_term": {
-          "direction": "short",
-          "action": "SELL/SHORT",
-          "exit_action": "BUY/COVER",
-          "entry": 33.04,
-          "stop": 42.79,
-          "target": 7.04,
+          "direction": "long",
+          "action": "BUY",
+          "exit_action": "SELL",
+          "entry": 33.59,
+          "stop": 24.02,
+          "target": 59.11,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "BLZE",
-      "atr": 0.77,
+      "atr": 0.73,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.32,
-          "stop": 9.09,
-          "target": 7.17,
+          "entry": 9.15,
+          "stop": 9.88,
+          "target": 8.05,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.32,
-          "stop": 9.47,
-          "target": 6.01,
+          "entry": 9.15,
+          "stop": 10.25,
+          "target": 6.96,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 8.32,
-          "stop": 10.63,
-          "target": 2.16,
+          "entry": 9.15,
+          "stop": 11.34,
+          "target": 3.31,
           "rr": 2.7
         }
       }
@@ -4799,60 +4799,60 @@
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.41,
-          "stop": 18.49,
-          "target": 20.79,
+          "entry": 19.25,
+          "stop": 18.33,
+          "target": 20.63,
           "rr": 1.5
         },
         "swing": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.41,
-          "stop": 18.03,
-          "target": 22.17,
+          "entry": 19.25,
+          "stop": 17.87,
+          "target": 22.01,
           "rr": 2.0
         },
         "long_term": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
-          "entry": 19.41,
-          "stop": 16.65,
-          "target": 26.77,
+          "entry": 19.25,
+          "stop": 16.49,
+          "target": 26.61,
           "rr": 2.7
         }
       }
     },
     {
       "ticker": "CRNC",
-      "atr": 0.52,
+      "atr": 0.56,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.16,
-          "stop": 7.68,
-          "target": 6.38,
+          "entry": 7.76,
+          "stop": 8.32,
+          "target": 6.92,
           "rr": 1.5
         },
         "swing": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.16,
-          "stop": 7.94,
-          "target": 5.6,
+          "entry": 7.76,
+          "stop": 8.6,
+          "target": 6.08,
           "rr": 2.0
         },
         "long_term": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
-          "entry": 7.16,
-          "stop": 8.72,
-          "target": 3.0,
+          "entry": 7.76,
+          "stop": 9.44,
+          "target": 3.28,
           "rr": 2.7
         }
       }
@@ -5148,15 +5148,15 @@
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=8-K"
     },
     {
+      "headline": "CRM 8-K filed 2026-12-02 (material event)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108524&type=8-K"
+    },
+    {
       "headline": "CRM 8-K filed 2026-10-20 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108524&type=8-K"
     },
     {
       "headline": "CRM 8-K filed 2026-09-17 (material event)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108524&type=8-K"
-    },
-    {
-      "headline": "CRM 8-K filed 2026-09-04 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108524&type=8-K"
     },
     {
@@ -5364,15 +5364,15 @@
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000773840&type=8-K"
     },
     {
+      "headline": "DE 8-K filed 2026-12-02 (material event)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=8-K"
+    },
+    {
       "headline": "DE 8-K filed 2026-11-25 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=8-K"
     },
     {
       "headline": "DE 8-K filed 2026-11-02 (material event)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=8-K"
-    },
-    {
-      "headline": "DE 8-K filed 2026-08-20 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=8-K"
     },
     {
@@ -5772,15 +5772,15 @@
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001840856&type=8-K"
     },
     {
+      "headline": "ACHR 8-K filed 2026-12-02 (material event)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824502&type=8-K"
+    },
+    {
       "headline": "ACHR 8-K filed 2026-11-09 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824502&type=8-K"
     },
     {
       "headline": "ACHR 8-K filed 2026-10-02 (material event)",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824502&type=8-K"
-    },
-    {
-      "headline": "ACHR 8-K filed 2026-09-24 (material event)",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824502&type=8-K"
     },
     {
@@ -6087,7 +6087,7 @@
     },
     {
       "ticker": "CRM",
-      "date": "2026-12-02"
+      "date": "2027-02-24"
     },
     {
       "ticker": "ADBE",
