@@ -5042,5 +5042,50 @@
         "direction": "long"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "signals": [
+      {
+        "ticker": "GOOGL",
+        "total_score": 78.0,
+        "conviction": "Strong",
+        "price": 285.39,
+        "horizon": "swing",
+        "direction": "short"
+      },
+      {
+        "ticker": "AMZN",
+        "total_score": 72.8,
+        "conviction": "Moderate",
+        "price": 254.52,
+        "horizon": "long_term",
+        "direction": "long"
+      },
+      {
+        "ticker": "AAPL",
+        "total_score": 69.4,
+        "conviction": "Moderate",
+        "price": 345.87,
+        "horizon": "long_term",
+        "direction": "long"
+      },
+      {
+        "ticker": "NVDA",
+        "total_score": 66.0,
+        "conviction": "Moderate",
+        "price": 138.81,
+        "horizon": "intraday",
+        "direction": "short"
+      },
+      {
+        "ticker": "MSFT",
+        "total_score": 64.8,
+        "conviction": "Moderate",
+        "price": 450.0,
+        "horizon": "long_term",
+        "direction": "long"
+      }
+    ]
   }
 ]
