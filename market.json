@@ -1,97 +1,97 @@
 {
-  "generated_at": "2026-12-10T03:29:54Z",
+  "generated_at": "2026-12-11T06:05:07Z",
   "regime": "volatile",
   "regime_reason": "SPY 20d daily vol 1.7% (elevated)",
   "sectors": [
     {
       "etf": "XLK",
-      "ret_1d": 0.8,
-      "ret_1m": -5.9
+      "ret_1d": -4.1,
+      "ret_1m": -8.7
     },
     {
       "etf": "XLE",
-      "ret_1d": 0.3,
-      "ret_1m": 1.4
+      "ret_1d": -1.6,
+      "ret_1m": -0.7
     },
     {
       "etf": "XLF",
-      "ret_1d": -0.3,
-      "ret_1m": -3.1
+      "ret_1d": -2.7,
+      "ret_1m": -6.2
     },
     {
       "etf": "XLV",
-      "ret_1d": -0.7,
-      "ret_1m": -2.4
+      "ret_1d": -2.3,
+      "ret_1m": -4.9
     },
     {
       "etf": "XLI",
-      "ret_1d": 1.1,
-      "ret_1m": -0.2
+      "ret_1d": -3.6,
+      "ret_1m": -3.7
     },
     {
       "etf": "XLY",
-      "ret_1d": -0.4,
-      "ret_1m": -3.6
+      "ret_1d": -2.0,
+      "ret_1m": -5.5
     },
     {
       "etf": "XLP",
-      "ret_1d": -0.6,
-      "ret_1m": 0.6
+      "ret_1d": -1.6,
+      "ret_1m": -1.2
     },
     {
       "etf": "XLU",
-      "ret_1d": 0.0,
-      "ret_1m": -0.2
+      "ret_1d": -1.9,
+      "ret_1m": -1.9
     },
     {
       "etf": "XLB",
-      "ret_1d": 1.3,
-      "ret_1m": -2.2
+      "ret_1d": -3.9,
+      "ret_1m": -5.9
     },
     {
       "etf": "XLRE",
-      "ret_1d": 0.3,
-      "ret_1m": -1.0
+      "ret_1d": -1.9,
+      "ret_1m": -2.7
     },
     {
       "etf": "XLC",
-      "ret_1d": -0.4,
-      "ret_1m": 3.7
+      "ret_1d": -1.6,
+      "ret_1m": 1.6
     }
   ],
   "top2_leading": [
     {
       "etf": "XLC",
-      "ret_1d": -0.4,
-      "ret_1m": 3.7
+      "ret_1d": -1.6,
+      "ret_1m": 1.6
     },
     {
       "etf": "XLE",
-      "ret_1d": 0.3,
-      "ret_1m": 1.4
+      "ret_1d": -1.6,
+      "ret_1m": -0.7
     }
   ],
   "top2_lagging": [
     {
       "etf": "XLK",
-      "ret_1d": 0.8,
-      "ret_1m": -5.9
+      "ret_1d": -4.1,
+      "ret_1m": -8.7
     },
     {
-      "etf": "XLY",
-      "ret_1d": -0.4,
-      "ret_1m": -3.6
+      "etf": "XLF",
+      "ret_1d": -2.7,
+      "ret_1m": -6.2
     }
   ],
-  "vix": 20.73,
+  "vix": 26.23,
   "vix_label": "elevated",
-  "vix_sentiment": 57,
-  "vix_sentiment_label": "Calm",
+  "vix_sentiment": 35,
+  "vix_sentiment_label": "Fear",
   "vix_sentiment_inputs": "Derived from VIX only (inverted). Not CNN's Fear&Greed (which adds put/call, breadth, junk-bond demand).",
   "key_spy_level": {
     "level": 689.81,
     "kind": "support",
-    "spy_price": 724.75,
-    "distance_pct": -4.8
+    "spy_price": 703.5,
+    "distance_pct": -1.9
   }
 }
