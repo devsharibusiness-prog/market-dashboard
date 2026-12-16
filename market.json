@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:15:27Z",
+  "generated_at": "2026-12-16T06:04:13Z",
   "regime": "volatile",
   "regime_reason": "SPY 20d daily vol 1.8% (elevated)",
   "sectors": [
@@ -83,10 +83,10 @@
       "ret_1m": -9.4
     }
   ],
-  "vix": 23.61,
+  "vix": 24.61,
   "vix_label": "elevated",
-  "vix_sentiment": 46,
-  "vix_sentiment_label": "Neutral",
+  "vix_sentiment": 42,
+  "vix_sentiment_label": "Fear",
   "vix_sentiment_inputs": "Derived from VIX only (inverted). Not CNN's Fear&Greed (which adds put/call, breadth, junk-bond demand).",
   "key_spy_level": {
     "level": 689.81,
