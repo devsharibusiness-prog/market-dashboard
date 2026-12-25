@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:08:06Z",
+  "generated_at": "2026-12-25T18:56:55Z",
   "brief": "\ud83d\udd34 Good day, SRIHARI! Here's your market pulse.  \n\ud83d\ude80 Today's headline mover is BTDR at +11.65% (Small cap).  \n\ud83d\udcca Breadth: 73 up vs 25 down on your watchlist.  \n\ud83d\udc9a Strength (oversold-in-uptrend): LLY, COST, JNJ, HD, LOW, GILD, ELF.  \n\u26a0 Pullback risk (overbought): AMZN, META, AVGO, ORCL, NFLX, ANET, RDDT, APP, PLTR.  \n\ud83d\udd0e Tip: open the Suggestions section for scored ideas. Signals are heuristics, not advice.",
   "quotes": [
     {
@@ -579,7 +579,7 @@
     {
       "ticker": "SATS",
       "price": 82.07,
-      "change_pct": 4.52,
+      "change_pct": 4.6,
       "cap_tier": "Unknown",
       "market_cap_str": null
     },
@@ -1823,15 +1823,15 @@
     },
     {
       "ticker": "TSLA",
-      "atr": 17.2,
+      "atr": 17.21,
       "buckets": {
         "intraday": {
           "direction": "long",
           "action": "BUY",
           "exit_action": "SELL",
           "entry": 393.52,
-          "stop": 376.32,
-          "target": 419.32,
+          "stop": 376.31,
+          "target": 419.33,
           "rr": 1.5
         },
         "swing": {
@@ -1839,8 +1839,8 @@
           "action": "BUY",
           "exit_action": "SELL",
           "entry": 393.52,
-          "stop": 367.72,
-          "target": 445.12,
+          "stop": 367.7,
+          "target": 445.15,
           "rr": 2.0
         },
         "long_term": {
@@ -1848,8 +1848,8 @@
           "action": "BUY",
           "exit_action": "SELL",
           "entry": 393.52,
-          "stop": 341.92,
-          "target": 531.12,
+          "stop": 341.89,
+          "target": 531.2,
           "rr": 2.7
         }
       }
@@ -3143,15 +3143,15 @@
     },
     {
       "ticker": "MU",
-      "atr": 55.59,
+      "atr": 55.61,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 760.19,
-          "stop": 815.78,
-          "target": 676.81,
+          "stop": 815.8,
+          "target": 676.78,
           "rr": 1.5
         },
         "swing": {
@@ -3159,8 +3159,8 @@
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 760.19,
-          "stop": 843.58,
-          "target": 593.42,
+          "stop": 843.61,
+          "target": 593.36,
           "rr": 2.0
         },
         "long_term": {
@@ -3168,8 +3168,8 @@
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 760.19,
-          "stop": 926.96,
-          "target": 315.47,
+          "stop": 927.02,
+          "target": 315.31,
           "rr": 2.7
         }
       }
@@ -3605,15 +3605,15 @@
     },
     {
       "ticker": "FSLR",
-      "atr": 6.46,
+      "atr": 6.49,
       "buckets": {
         "intraday": {
           "direction": "short",
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 149.78,
-          "stop": 156.24,
-          "target": 140.09,
+          "stop": 156.27,
+          "target": 140.05,
           "rr": 1.5
         },
         "swing": {
@@ -3621,8 +3621,8 @@
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 149.78,
-          "stop": 159.47,
-          "target": 130.4,
+          "stop": 159.51,
+          "target": 130.31,
           "rr": 2.0
         },
         "long_term": {
@@ -3630,8 +3630,8 @@
           "action": "SELL/SHORT",
           "exit_action": "BUY/COVER",
           "entry": 149.78,
-          "stop": 169.16,
-          "target": 98.1,
+          "stop": 169.25,
+          "target": 97.86,
           "rr": 2.7
         }
       }
