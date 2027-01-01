@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:05:22Z",
+  "generated_at": "2027-01-01T20:18:23Z",
   "suggestions": [
     {
       "ticker": "AAPL",
@@ -21,22 +21,22 @@
       "trend": "uptrend",
       "trend_aligned": true,
       "trade_direction": "long",
-      "backtest_winrate": 59.7,
-      "backtest_sample": 201,
-      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 201 samples",
+      "backtest_winrate": 59.5,
+      "backtest_sample": 200,
+      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 200 samples",
       "backtest_low_sample": false,
-      "avg_win_pct": 2.88,
+      "avg_win_pct": 2.86,
       "avg_loss_pct": -2.48,
-      "ev_pct": 0.72,
+      "ev_pct": 0.7,
       "setup_grade": "A",
       "breakout_level": 354.05,
       "breakout_distance_pct": 5.0,
-      "rr": 1.62,
+      "rr": 1.55,
       "position_sizing": {
         "shares": 9,
         "dollar_risk": 100.0,
-        "position_value": 3033.64,
-        "risk_per_share": 10.5,
+        "position_value": 3035.97,
+        "risk_per_share": 10.76,
         "direction": "long"
       },
       "sentiment": {
@@ -45,47 +45,47 @@
         "method": "crude keyword heuristic, NOT AI"
       },
       "relative_strength_1m": -2.1,
-      "relative_strength_3m": 7.3,
+      "relative_strength_3m": 7.2,
       "tech_notes": [
         "RSI 45",
         "Uptrend",
-        "1M -4.0%",
-        "RelVol 0.5x (5d/20d)"
+        "1M -3.9%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 37.54",
+        "P/E 37.56",
         "Rev +11.7%"
       ],
       "technicals": {
-        "rsi": 44.99,
-        "ma50": 345.53,
+        "rsi": 45.26,
+        "ma50": 345.54,
         "ma200": 313.71,
-        "mom_1m": -4.0,
-        "mom_3m": 2.1,
-        "pos_52w": 88.5,
+        "mom_1m": -3.9,
+        "mom_3m": 2.2,
+        "pos_52w": 88.7,
         "pos_52w_text": "89% of 52w range",
-        "volatility": 1.3,
-        "price": 337.07,
+        "volatility": 1.29,
+        "price": 337.33,
         "atr": 5.62,
         "sparkline": [
           345.67,
           343.76,
           343.4,
           339.98,
-          337.07
+          337.33
         ],
-        "volume_ratio": 0.49,
+        "volume_ratio": 0.55,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": -2.5,
+        "sector_rel": -2.6,
         "sector_etf": "XLK",
         "sector_name": "Technology",
         "support": 326.57,
         "resistance": 354.05,
         "rs_spy_1m": -2.1,
-        "rs_spy_3m": 7.3
+        "rs_spy_3m": 7.2
       },
       "fundamentals": {
-        "pe": 37.54,
+        "pe": 37.56,
         "rev_growth": 11.7,
         "margin": 27.6,
         "roe": 142.3,
@@ -126,17 +126,17 @@
       "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 30 samples",
       "backtest_low_sample": false,
       "avg_win_pct": 5.95,
-      "avg_loss_pct": -7.73,
+      "avg_loss_pct": -7.72,
       "ev_pct": -1.8,
       "setup_grade": "C",
       "breakout_level": 150.57,
-      "breakout_distance_pct": 11.8,
-      "rr": 0.97,
+      "breakout_distance_pct": 11.7,
+      "rr": 0.99,
       "position_sizing": {
         "shares": 6,
         "dollar_risk": 100.0,
-        "position_value": 807.81,
-        "risk_per_share": 15.94,
+        "position_value": 809.1,
+        "risk_per_share": 15.72,
         "direction": "short"
       },
       "sentiment": {
@@ -145,36 +145,36 @@
         "method": "crude keyword heuristic, NOT AI"
       },
       "relative_strength_1m": -12.0,
-      "relative_strength_3m": -36.4,
+      "relative_strength_3m": -36.5,
       "tech_notes": [
         "RSI 59",
         "Downtrend",
-        "1M -13.9%",
-        "RelVol 0.5x (5d/20d)"
+        "1M -13.8%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 14.46",
+        "P/E 14.48",
         "Rev +103.2%"
       ],
       "technicals": {
-        "rsi": 58.53,
-        "ma50": 160.81,
+        "rsi": 58.77,
+        "ma50": 160.82,
         "ma200": 196.7,
-        "mom_1m": -13.9,
-        "mom_3m": -41.6,
-        "pos_52w": 28.1,
+        "mom_1m": -13.8,
+        "mom_3m": -41.5,
+        "pos_52w": 28.2,
         "pos_52w_text": "28% of 52w range",
         "volatility": 4.33,
-        "price": 134.63,
+        "price": 134.85,
         "atr": 6.09,
         "sparkline": [
           141.83,
           141.85,
           140.11,
           136.67,
-          134.63
+          134.85
         ],
-        "volume_ratio": 0.53,
+        "volume_ratio": 0.56,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
         "sector_rel": -12.4,
         "sector_etf": "XLK",
@@ -182,10 +182,10 @@
         "support": 119.22,
         "resistance": 150.57,
         "rs_spy_1m": -12.0,
-        "rs_spy_3m": -36.4
+        "rs_spy_3m": -36.5
       },
       "fundamentals": {
-        "pe": 14.46,
+        "pe": 14.48,
         "rev_growth": 103.2,
         "margin": 62.5,
         "roe": 117.4,
@@ -226,17 +226,17 @@
       "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 32 samples",
       "backtest_low_sample": false,
       "avg_win_pct": 5.5,
-      "avg_loss_pct": -5.15,
-      "ev_pct": 0.17,
-      "setup_grade": "C",
+      "avg_loss_pct": -5.13,
+      "ev_pct": 0.19,
+      "setup_grade": "B",
       "breakout_level": 292.91,
-      "breakout_distance_pct": 4.4,
-      "rr": 1.45,
+      "breakout_distance_pct": 4.1,
+      "rr": 1.6,
       "position_sizing": {
         "shares": 8,
         "dollar_risk": 100.0,
-        "position_value": 2244.31,
-        "risk_per_share": 12.37,
+        "position_value": 2250.0,
+        "risk_per_share": 11.66,
         "direction": "short"
       },
       "sentiment": {
@@ -244,48 +244,48 @@
         "label": "neutral",
         "method": "crude keyword heuristic, NOT AI"
       },
-      "relative_strength_1m": -4.5,
+      "relative_strength_1m": -4.4,
       "relative_strength_3m": -11.8,
       "tech_notes": [
-        "RSI 58",
+        "RSI 59",
         "Downtrend",
-        "1M -6.4%",
+        "1M -6.2%",
         "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 14.66",
+        "P/E 14.69",
         "Rev +24.7%"
       ],
       "technicals": {
-        "rsi": 57.98,
-        "ma50": 287.76,
+        "rsi": 58.76,
+        "ma50": 287.77,
         "ma200": 333.05,
-        "mom_1m": -6.4,
-        "mom_3m": -17.0,
-        "pos_52w": 53.0,
+        "mom_1m": -6.2,
+        "mom_3m": -16.8,
+        "pos_52w": 53.3,
         "pos_52w_text": "53% of 52w range",
         "volatility": 1.9,
-        "price": 280.54,
+        "price": 281.25,
         "atr": 7.37,
         "sparkline": [
           292.91,
           290.16,
           285.55,
           282.05,
-          280.54
+          281.25
         ],
-        "volume_ratio": 0.58,
+        "volume_ratio": 0.64,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
         "sector_rel": -9.2,
         "sector_etf": "XLC",
         "sector_name": "Communication Services",
         "support": 262.57,
         "resistance": 292.91,
-        "rs_spy_1m": -4.5,
+        "rs_spy_1m": -4.4,
         "rs_spy_3m": -11.8
       },
       "fundamentals": {
-        "pe": 14.66,
+        "pe": 14.69,
         "rev_growth": 24.7,
         "margin": 50.0,
         "roe": 44.3,
@@ -299,106 +299,6 @@
           "miss"
         ],
         "avg_post_earnings_move_pct": 5.1
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "total_score": 68.8,
-      "score_formula": "60% technical + 40% fundamental",
-      "technical_score": 26.7,
-      "fundamental_score": 46.0,
-      "rsi_score": 100.0,
-      "momentum_score": 30.0,
-      "fundamental_subscore": 92.0,
-      "volume_score": 30.0,
-      "confidence_pct": 60.0,
-      "horizon": "long_term",
-      "expected_window": "6-18+ months",
-      "horizon_reason": "Established uptrend, suited to holding",
-      "conviction": "Moderate",
-      "conviction_emoji": "\ud83d\udfe1",
-      "trigger": "Holding above 200-day MA",
-      "trend": "uptrend",
-      "trend_aligned": true,
-      "trade_direction": "long",
-      "backtest_winrate": 48.6,
-      "backtest_sample": 111,
-      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 111 samples",
-      "backtest_low_sample": false,
-      "avg_win_pct": 1.97,
-      "avg_loss_pct": -2.88,
-      "ev_pct": -0.52,
-      "setup_grade": "B",
-      "breakout_level": 476.88,
-      "breakout_distance_pct": 4.5,
-      "rr": 0.61,
-      "position_sizing": {
-        "shares": 2,
-        "dollar_risk": 100.0,
-        "position_value": 912.28,
-        "risk_per_share": 33.86,
-        "direction": "long"
-      },
-      "sentiment": {
-        "headline": null,
-        "label": "neutral",
-        "method": "crude keyword heuristic, NOT AI"
-      },
-      "relative_strength_1m": -2.1,
-      "relative_strength_3m": -5.7,
-      "tech_notes": [
-        "RSI 60",
-        "Uptrend",
-        "1M -4.1%",
-        "RelVol 0.4x (5d/20d)"
-      ],
-      "fund_notes": [
-        "P/E 23.8",
-        "Rev +18.8%"
-      ],
-      "technicals": {
-        "rsi": 59.71,
-        "ma50": 489.43,
-        "ma200": 450.36,
-        "mom_1m": -4.1,
-        "mom_3m": -10.9,
-        "pos_52w": 51.9,
-        "pos_52w_text": "52% of 52w range",
-        "volatility": 2.35,
-        "price": 456.14,
-        "atr": 10.23,
-        "sparkline": [
-          466.63,
-          463.73,
-          461.84,
-          462.17,
-          456.14
-        ],
-        "volume_ratio": 0.43,
-        "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": -2.5,
-        "sector_etf": "XLK",
-        "sector_name": "Technology",
-        "support": 422.28,
-        "resistance": 476.88,
-        "rs_spy_1m": -2.1,
-        "rs_spy_3m": -5.7
-      },
-      "fundamentals": {
-        "pe": 23.8,
-        "rev_growth": 18.8,
-        "margin": 41.2,
-        "roe": 34.2,
-        "debt_to_equity": 28.46,
-        "sector": "Technology",
-        "eps_estimate": 24.28,
-        "earnings_streak": [
-          "beat",
-          "beat",
-          "beat",
-          "beat"
-        ],
-        "avg_post_earnings_move_pct": 6.3
       }
     },
     {
@@ -435,8 +335,8 @@
       "position_sizing": {
         "shares": 4,
         "dollar_risk": 100.0,
-        "position_value": 1079.68,
-        "risk_per_share": 20.03,
+        "position_value": 1080.08,
+        "risk_per_share": 20.13,
         "direction": "long"
       },
       "sentiment": {
@@ -444,48 +344,48 @@
         "label": "neutral",
         "method": "crude keyword heuristic, NOT AI"
       },
-      "relative_strength_1m": 4.8,
-      "relative_strength_3m": 13.9,
+      "relative_strength_1m": 4.7,
+      "relative_strength_3m": 13.8,
       "tech_notes": [
         "RSI 79",
         "Uptrend",
-        "1M +2.8%",
-        "RelVol 0.5x (5d/20d)"
+        "1M +2.9%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 21.8",
+        "P/E 21.83",
         "Rev +12.1%"
       ],
       "technicals": {
-        "rsi": 78.95,
+        "rsi": 79.18,
         "ma50": 258.9,
         "ma200": 252.12,
-        "mom_1m": 2.8,
-        "mom_3m": 8.7,
-        "pos_52w": 87.9,
+        "mom_1m": 2.9,
+        "mom_3m": 8.8,
+        "pos_52w": 88.0,
         "pos_52w_text": "88% of 52w range",
         "volatility": 1.49,
-        "price": 269.92,
+        "price": 270.02,
         "atr": 5.36,
         "sparkline": [
           274.21,
           274.04,
           273.99,
           271.84,
-          269.92
+          270.02
         ],
-        "volume_ratio": 0.53,
+        "volume_ratio": 0.59,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": 6.5,
+        "sector_rel": 6.4,
         "sector_etf": "XLY",
         "sector_name": "Consumer Cyclical",
         "support": 249.89,
         "resistance": 274.21,
-        "rs_spy_1m": 4.8,
-        "rs_spy_3m": 13.9
+        "rs_spy_1m": 4.7,
+        "rs_spy_3m": 13.8
       },
       "fundamentals": {
-        "pe": 21.8,
+        "pe": 21.83,
         "rev_growth": 12.1,
         "margin": 16.9,
         "roe": 27.4,
@@ -499,6 +399,106 @@
           "miss"
         ],
         "avg_post_earnings_move_pct": 5.9
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "total_score": 59.8,
+      "score_formula": "60% technical + 40% fundamental",
+      "technical_score": 19.2,
+      "fundamental_score": 46.0,
+      "rsi_score": 55.0,
+      "momentum_score": 30.0,
+      "fundamental_subscore": 92.0,
+      "volume_score": 30.0,
+      "confidence_pct": 60.0,
+      "horizon": "long_term",
+      "expected_window": "6-18+ months",
+      "horizon_reason": "Established uptrend, suited to holding",
+      "conviction": "Moderate",
+      "conviction_emoji": "\ud83d\udfe1",
+      "trigger": "Holding above 200-day MA",
+      "trend": "uptrend",
+      "trend_aligned": true,
+      "trade_direction": "long",
+      "backtest_winrate": 48.2,
+      "backtest_sample": 110,
+      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 110 samples",
+      "backtest_low_sample": false,
+      "avg_win_pct": 1.97,
+      "avg_loss_pct": -2.88,
+      "ev_pct": -0.54,
+      "setup_grade": "B",
+      "breakout_level": 476.88,
+      "breakout_distance_pct": 4.3,
+      "rr": 0.56,
+      "position_sizing": {
+        "shares": 2,
+        "dollar_risk": 100.0,
+        "position_value": 914.62,
+        "risk_per_share": 35.03,
+        "direction": "long"
+      },
+      "sentiment": {
+        "headline": null,
+        "label": "neutral",
+        "method": "crude keyword heuristic, NOT AI"
+      },
+      "relative_strength_1m": -2.0,
+      "relative_strength_3m": -5.6,
+      "tech_notes": [
+        "RSI 61",
+        "Uptrend",
+        "1M -3.8%",
+        "RelVol 0.5x (5d/20d)"
+      ],
+      "fund_notes": [
+        "P/E 23.87",
+        "Rev +18.8%"
+      ],
+      "technicals": {
+        "rsi": 60.67,
+        "ma50": 489.45,
+        "ma200": 450.36,
+        "mom_1m": -3.8,
+        "mom_3m": -10.6,
+        "pos_52w": 52.5,
+        "pos_52w_text": "52% of 52w range",
+        "volatility": 2.34,
+        "price": 457.31,
+        "atr": 10.23,
+        "sparkline": [
+          466.63,
+          463.73,
+          461.84,
+          462.17,
+          457.31
+        ],
+        "volume_ratio": 0.49,
+        "volume_desc": "Relative volume = 5-day avg / 20-day avg",
+        "sector_rel": -2.4,
+        "sector_etf": "XLK",
+        "sector_name": "Technology",
+        "support": 422.28,
+        "resistance": 476.88,
+        "rs_spy_1m": -2.0,
+        "rs_spy_3m": -5.6
+      },
+      "fundamentals": {
+        "pe": 23.87,
+        "rev_growth": 18.8,
+        "margin": 41.2,
+        "roe": 34.2,
+        "debt_to_equity": 28.46,
+        "sector": "Technology",
+        "eps_estimate": 24.23,
+        "earnings_streak": [
+          "beat",
+          "beat",
+          "beat",
+          "beat"
+        ],
+        "avg_post_earnings_move_pct": 6.3
       }
     }
   ],
@@ -529,17 +529,17 @@
         "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 30 samples",
         "backtest_low_sample": false,
         "avg_win_pct": 5.95,
-        "avg_loss_pct": -7.73,
+        "avg_loss_pct": -7.72,
         "ev_pct": -1.8,
         "setup_grade": "C",
         "breakout_level": 150.57,
-        "breakout_distance_pct": 11.8,
-        "rr": 0.97,
+        "breakout_distance_pct": 11.7,
+        "rr": 0.99,
         "position_sizing": {
           "shares": 6,
           "dollar_risk": 100.0,
-          "position_value": 807.81,
-          "risk_per_share": 15.94,
+          "position_value": 809.1,
+          "risk_per_share": 15.72,
           "direction": "short"
         },
         "sentiment": {
@@ -548,36 +548,36 @@
           "method": "crude keyword heuristic, NOT AI"
         },
         "relative_strength_1m": -12.0,
-        "relative_strength_3m": -36.4,
+        "relative_strength_3m": -36.5,
         "tech_notes": [
           "RSI 59",
           "Downtrend",
-          "1M -13.9%",
-          "RelVol 0.5x (5d/20d)"
+          "1M -13.8%",
+          "RelVol 0.6x (5d/20d)"
         ],
         "fund_notes": [
-          "P/E 14.46",
+          "P/E 14.48",
           "Rev +103.2%"
         ],
         "technicals": {
-          "rsi": 58.53,
-          "ma50": 160.81,
+          "rsi": 58.77,
+          "ma50": 160.82,
           "ma200": 196.7,
-          "mom_1m": -13.9,
-          "mom_3m": -41.6,
-          "pos_52w": 28.1,
+          "mom_1m": -13.8,
+          "mom_3m": -41.5,
+          "pos_52w": 28.2,
           "pos_52w_text": "28% of 52w range",
           "volatility": 4.33,
-          "price": 134.63,
+          "price": 134.85,
           "atr": 6.09,
           "sparkline": [
             141.83,
             141.85,
             140.11,
             136.67,
-            134.63
+            134.85
           ],
-          "volume_ratio": 0.53,
+          "volume_ratio": 0.56,
           "volume_desc": "Relative volume = 5-day avg / 20-day avg",
           "sector_rel": -12.4,
           "sector_etf": "XLK",
@@ -585,10 +585,10 @@
           "support": 119.22,
           "resistance": 150.57,
           "rs_spy_1m": -12.0,
-          "rs_spy_3m": -36.4
+          "rs_spy_3m": -36.5
         },
         "fundamentals": {
-          "pe": 14.46,
+          "pe": 14.48,
           "rev_growth": 103.2,
           "margin": 62.5,
           "roe": 117.4,
@@ -631,17 +631,17 @@
         "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 32 samples",
         "backtest_low_sample": false,
         "avg_win_pct": 5.5,
-        "avg_loss_pct": -5.15,
-        "ev_pct": 0.17,
-        "setup_grade": "C",
+        "avg_loss_pct": -5.13,
+        "ev_pct": 0.19,
+        "setup_grade": "B",
         "breakout_level": 292.91,
-        "breakout_distance_pct": 4.4,
-        "rr": 1.45,
+        "breakout_distance_pct": 4.1,
+        "rr": 1.6,
         "position_sizing": {
           "shares": 8,
           "dollar_risk": 100.0,
-          "position_value": 2244.31,
-          "risk_per_share": 12.37,
+          "position_value": 2250.0,
+          "risk_per_share": 11.66,
           "direction": "short"
         },
         "sentiment": {
@@ -649,48 +649,48 @@
           "label": "neutral",
           "method": "crude keyword heuristic, NOT AI"
         },
-        "relative_strength_1m": -4.5,
+        "relative_strength_1m": -4.4,
         "relative_strength_3m": -11.8,
         "tech_notes": [
-          "RSI 58",
+          "RSI 59",
           "Downtrend",
-          "1M -6.4%",
+          "1M -6.2%",
           "RelVol 0.6x (5d/20d)"
         ],
         "fund_notes": [
-          "P/E 14.66",
+          "P/E 14.69",
           "Rev +24.7%"
         ],
         "technicals": {
-          "rsi": 57.98,
-          "ma50": 287.76,
+          "rsi": 58.76,
+          "ma50": 287.77,
           "ma200": 333.05,
-          "mom_1m": -6.4,
-          "mom_3m": -17.0,
-          "pos_52w": 53.0,
+          "mom_1m": -6.2,
+          "mom_3m": -16.8,
+          "pos_52w": 53.3,
           "pos_52w_text": "53% of 52w range",
           "volatility": 1.9,
-          "price": 280.54,
+          "price": 281.25,
           "atr": 7.37,
           "sparkline": [
             292.91,
             290.16,
             285.55,
             282.05,
-            280.54
+            281.25
           ],
-          "volume_ratio": 0.58,
+          "volume_ratio": 0.64,
           "volume_desc": "Relative volume = 5-day avg / 20-day avg",
           "sector_rel": -9.2,
           "sector_etf": "XLC",
           "sector_name": "Communication Services",
           "support": 262.57,
           "resistance": 292.91,
-          "rs_spy_1m": -4.5,
+          "rs_spy_1m": -4.4,
           "rs_spy_3m": -11.8
         },
         "fundamentals": {
-          "pe": 14.66,
+          "pe": 14.69,
           "rev_growth": 24.7,
           "margin": 50.0,
           "roe": 44.3,
@@ -728,22 +728,22 @@
         "trend": "uptrend",
         "trend_aligned": true,
         "trade_direction": "long",
-        "backtest_winrate": 59.7,
-        "backtest_sample": 201,
-        "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 201 samples",
+        "backtest_winrate": 59.5,
+        "backtest_sample": 200,
+        "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 200 samples",
         "backtest_low_sample": false,
-        "avg_win_pct": 2.88,
+        "avg_win_pct": 2.86,
         "avg_loss_pct": -2.48,
-        "ev_pct": 0.72,
+        "ev_pct": 0.7,
         "setup_grade": "A",
         "breakout_level": 354.05,
         "breakout_distance_pct": 5.0,
-        "rr": 1.62,
+        "rr": 1.55,
         "position_sizing": {
           "shares": 9,
           "dollar_risk": 100.0,
-          "position_value": 3033.64,
-          "risk_per_share": 10.5,
+          "position_value": 3035.97,
+          "risk_per_share": 10.76,
           "direction": "long"
         },
         "sentiment": {
@@ -752,47 +752,47 @@
           "method": "crude keyword heuristic, NOT AI"
         },
         "relative_strength_1m": -2.1,
-        "relative_strength_3m": 7.3,
+        "relative_strength_3m": 7.2,
         "tech_notes": [
           "RSI 45",
           "Uptrend",
-          "1M -4.0%",
-          "RelVol 0.5x (5d/20d)"
+          "1M -3.9%",
+          "RelVol 0.6x (5d/20d)"
         ],
         "fund_notes": [
-          "P/E 37.54",
+          "P/E 37.56",
           "Rev +11.7%"
         ],
         "technicals": {
-          "rsi": 44.99,
-          "ma50": 345.53,
+          "rsi": 45.26,
+          "ma50": 345.54,
           "ma200": 313.71,
-          "mom_1m": -4.0,
-          "mom_3m": 2.1,
-          "pos_52w": 88.5,
+          "mom_1m": -3.9,
+          "mom_3m": 2.2,
+          "pos_52w": 88.7,
           "pos_52w_text": "89% of 52w range",
-          "volatility": 1.3,
-          "price": 337.07,
+          "volatility": 1.29,
+          "price": 337.33,
           "atr": 5.62,
           "sparkline": [
             345.67,
             343.76,
             343.4,
             339.98,
-            337.07
+            337.33
           ],
-          "volume_ratio": 0.49,
+          "volume_ratio": 0.55,
           "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-          "sector_rel": -2.5,
+          "sector_rel": -2.6,
           "sector_etf": "XLK",
           "sector_name": "Technology",
           "support": 326.57,
           "resistance": 354.05,
           "rs_spy_1m": -2.1,
-          "rs_spy_3m": 7.3
+          "rs_spy_3m": 7.2
         },
         "fundamentals": {
-          "pe": 37.54,
+          "pe": 37.56,
           "rev_growth": 11.7,
           "margin": 27.6,
           "roe": 142.3,
@@ -806,106 +806,6 @@
             "beat"
           ],
           "avg_post_earnings_move_pct": 2.8
-        }
-      },
-      {
-        "ticker": "MSFT",
-        "total_score": 68.8,
-        "score_formula": "60% technical + 40% fundamental",
-        "technical_score": 26.7,
-        "fundamental_score": 46.0,
-        "rsi_score": 100.0,
-        "momentum_score": 30.0,
-        "fundamental_subscore": 92.0,
-        "volume_score": 30.0,
-        "confidence_pct": 60.0,
-        "horizon": "long_term",
-        "expected_window": "6-18+ months",
-        "horizon_reason": "Established uptrend, suited to holding",
-        "conviction": "Moderate",
-        "conviction_emoji": "\ud83d\udfe1",
-        "trigger": "Holding above 200-day MA",
-        "trend": "uptrend",
-        "trend_aligned": true,
-        "trade_direction": "long",
-        "backtest_winrate": 48.6,
-        "backtest_sample": 111,
-        "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 111 samples",
-        "backtest_low_sample": false,
-        "avg_win_pct": 1.97,
-        "avg_loss_pct": -2.88,
-        "ev_pct": -0.52,
-        "setup_grade": "B",
-        "breakout_level": 476.88,
-        "breakout_distance_pct": 4.5,
-        "rr": 0.61,
-        "position_sizing": {
-          "shares": 2,
-          "dollar_risk": 100.0,
-          "position_value": 912.28,
-          "risk_per_share": 33.86,
-          "direction": "long"
-        },
-        "sentiment": {
-          "headline": null,
-          "label": "neutral",
-          "method": "crude keyword heuristic, NOT AI"
-        },
-        "relative_strength_1m": -2.1,
-        "relative_strength_3m": -5.7,
-        "tech_notes": [
-          "RSI 60",
-          "Uptrend",
-          "1M -4.1%",
-          "RelVol 0.4x (5d/20d)"
-        ],
-        "fund_notes": [
-          "P/E 23.8",
-          "Rev +18.8%"
-        ],
-        "technicals": {
-          "rsi": 59.71,
-          "ma50": 489.43,
-          "ma200": 450.36,
-          "mom_1m": -4.1,
-          "mom_3m": -10.9,
-          "pos_52w": 51.9,
-          "pos_52w_text": "52% of 52w range",
-          "volatility": 2.35,
-          "price": 456.14,
-          "atr": 10.23,
-          "sparkline": [
-            466.63,
-            463.73,
-            461.84,
-            462.17,
-            456.14
-          ],
-          "volume_ratio": 0.43,
-          "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-          "sector_rel": -2.5,
-          "sector_etf": "XLK",
-          "sector_name": "Technology",
-          "support": 422.28,
-          "resistance": 476.88,
-          "rs_spy_1m": -2.1,
-          "rs_spy_3m": -5.7
-        },
-        "fundamentals": {
-          "pe": 23.8,
-          "rev_growth": 18.8,
-          "margin": 41.2,
-          "roe": 34.2,
-          "debt_to_equity": 28.46,
-          "sector": "Technology",
-          "eps_estimate": 24.28,
-          "earnings_streak": [
-            "beat",
-            "beat",
-            "beat",
-            "beat"
-          ],
-          "avg_post_earnings_move_pct": 6.3
         }
       },
       {
@@ -942,8 +842,8 @@
         "position_sizing": {
           "shares": 4,
           "dollar_risk": 100.0,
-          "position_value": 1079.68,
-          "risk_per_share": 20.03,
+          "position_value": 1080.08,
+          "risk_per_share": 20.13,
           "direction": "long"
         },
         "sentiment": {
@@ -951,48 +851,48 @@
           "label": "neutral",
           "method": "crude keyword heuristic, NOT AI"
         },
-        "relative_strength_1m": 4.8,
-        "relative_strength_3m": 13.9,
+        "relative_strength_1m": 4.7,
+        "relative_strength_3m": 13.8,
         "tech_notes": [
           "RSI 79",
           "Uptrend",
-          "1M +2.8%",
-          "RelVol 0.5x (5d/20d)"
+          "1M +2.9%",
+          "RelVol 0.6x (5d/20d)"
         ],
         "fund_notes": [
-          "P/E 21.8",
+          "P/E 21.83",
           "Rev +12.1%"
         ],
         "technicals": {
-          "rsi": 78.95,
+          "rsi": 79.18,
           "ma50": 258.9,
           "ma200": 252.12,
-          "mom_1m": 2.8,
-          "mom_3m": 8.7,
-          "pos_52w": 87.9,
+          "mom_1m": 2.9,
+          "mom_3m": 8.8,
+          "pos_52w": 88.0,
           "pos_52w_text": "88% of 52w range",
           "volatility": 1.49,
-          "price": 269.92,
+          "price": 270.02,
           "atr": 5.36,
           "sparkline": [
             274.21,
             274.04,
             273.99,
             271.84,
-            269.92
+            270.02
           ],
-          "volume_ratio": 0.53,
+          "volume_ratio": 0.59,
           "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-          "sector_rel": 6.5,
+          "sector_rel": 6.4,
           "sector_etf": "XLY",
           "sector_name": "Consumer Cyclical",
           "support": 249.89,
           "resistance": 274.21,
-          "rs_spy_1m": 4.8,
-          "rs_spy_3m": 13.9
+          "rs_spy_1m": 4.7,
+          "rs_spy_3m": 13.8
         },
         "fundamentals": {
-          "pe": 21.8,
+          "pe": 21.83,
           "rev_growth": 12.1,
           "margin": 16.9,
           "roe": 27.4,
@@ -1006,6 +906,106 @@
             "miss"
           ],
           "avg_post_earnings_move_pct": 5.9
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "total_score": 59.8,
+        "score_formula": "60% technical + 40% fundamental",
+        "technical_score": 19.2,
+        "fundamental_score": 46.0,
+        "rsi_score": 55.0,
+        "momentum_score": 30.0,
+        "fundamental_subscore": 92.0,
+        "volume_score": 30.0,
+        "confidence_pct": 60.0,
+        "horizon": "long_term",
+        "expected_window": "6-18+ months",
+        "horizon_reason": "Established uptrend, suited to holding",
+        "conviction": "Moderate",
+        "conviction_emoji": "\ud83d\udfe1",
+        "trigger": "Holding above 200-day MA",
+        "trend": "uptrend",
+        "trend_aligned": true,
+        "trade_direction": "long",
+        "backtest_winrate": 48.2,
+        "backtest_sample": 110,
+        "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 110 samples",
+        "backtest_low_sample": false,
+        "avg_win_pct": 1.97,
+        "avg_loss_pct": -2.88,
+        "ev_pct": -0.54,
+        "setup_grade": "B",
+        "breakout_level": 476.88,
+        "breakout_distance_pct": 4.3,
+        "rr": 0.56,
+        "position_sizing": {
+          "shares": 2,
+          "dollar_risk": 100.0,
+          "position_value": 914.62,
+          "risk_per_share": 35.03,
+          "direction": "long"
+        },
+        "sentiment": {
+          "headline": null,
+          "label": "neutral",
+          "method": "crude keyword heuristic, NOT AI"
+        },
+        "relative_strength_1m": -2.0,
+        "relative_strength_3m": -5.6,
+        "tech_notes": [
+          "RSI 61",
+          "Uptrend",
+          "1M -3.8%",
+          "RelVol 0.5x (5d/20d)"
+        ],
+        "fund_notes": [
+          "P/E 23.87",
+          "Rev +18.8%"
+        ],
+        "technicals": {
+          "rsi": 60.67,
+          "ma50": 489.45,
+          "ma200": 450.36,
+          "mom_1m": -3.8,
+          "mom_3m": -10.6,
+          "pos_52w": 52.5,
+          "pos_52w_text": "52% of 52w range",
+          "volatility": 2.34,
+          "price": 457.31,
+          "atr": 10.23,
+          "sparkline": [
+            466.63,
+            463.73,
+            461.84,
+            462.17,
+            457.31
+          ],
+          "volume_ratio": 0.49,
+          "volume_desc": "Relative volume = 5-day avg / 20-day avg",
+          "sector_rel": -2.4,
+          "sector_etf": "XLK",
+          "sector_name": "Technology",
+          "support": 422.28,
+          "resistance": 476.88,
+          "rs_spy_1m": -2.0,
+          "rs_spy_3m": -5.6
+        },
+        "fundamentals": {
+          "pe": 23.87,
+          "rev_growth": 18.8,
+          "margin": 41.2,
+          "roe": 34.2,
+          "debt_to_equity": 28.46,
+          "sector": "Technology",
+          "eps_estimate": 24.23,
+          "earnings_streak": [
+            "beat",
+            "beat",
+            "beat",
+            "beat"
+          ],
+          "avg_post_earnings_move_pct": 6.3
         }
       }
     ]
@@ -1031,22 +1031,22 @@
       "trend": "uptrend",
       "trend_aligned": true,
       "trade_direction": "long",
-      "backtest_winrate": 59.7,
-      "backtest_sample": 201,
-      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 201 samples",
+      "backtest_winrate": 59.5,
+      "backtest_sample": 200,
+      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 200 samples",
       "backtest_low_sample": false,
-      "avg_win_pct": 2.88,
+      "avg_win_pct": 2.86,
       "avg_loss_pct": -2.48,
-      "ev_pct": 0.72,
+      "ev_pct": 0.7,
       "setup_grade": "A",
       "breakout_level": 354.05,
       "breakout_distance_pct": 5.0,
-      "rr": 1.62,
+      "rr": 1.55,
       "position_sizing": {
         "shares": 9,
         "dollar_risk": 100.0,
-        "position_value": 3033.64,
-        "risk_per_share": 10.5,
+        "position_value": 3035.97,
+        "risk_per_share": 10.76,
         "direction": "long"
       },
       "sentiment": {
@@ -1055,47 +1055,47 @@
         "method": "crude keyword heuristic, NOT AI"
       },
       "relative_strength_1m": -2.1,
-      "relative_strength_3m": 7.3,
+      "relative_strength_3m": 7.2,
       "tech_notes": [
         "RSI 45",
         "Uptrend",
-        "1M -4.0%",
-        "RelVol 0.5x (5d/20d)"
+        "1M -3.9%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 37.54",
+        "P/E 37.56",
         "Rev +11.7%"
       ],
       "technicals": {
-        "rsi": 44.99,
-        "ma50": 345.53,
+        "rsi": 45.26,
+        "ma50": 345.54,
         "ma200": 313.71,
-        "mom_1m": -4.0,
-        "mom_3m": 2.1,
-        "pos_52w": 88.5,
+        "mom_1m": -3.9,
+        "mom_3m": 2.2,
+        "pos_52w": 88.7,
         "pos_52w_text": "89% of 52w range",
-        "volatility": 1.3,
-        "price": 337.07,
+        "volatility": 1.29,
+        "price": 337.33,
         "atr": 5.62,
         "sparkline": [
           345.67,
           343.76,
           343.4,
           339.98,
-          337.07
+          337.33
         ],
-        "volume_ratio": 0.49,
+        "volume_ratio": 0.55,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": -2.5,
+        "sector_rel": -2.6,
         "sector_etf": "XLK",
         "sector_name": "Technology",
         "support": 326.57,
         "resistance": 354.05,
         "rs_spy_1m": -2.1,
-        "rs_spy_3m": 7.3
+        "rs_spy_3m": 7.2
       },
       "fundamentals": {
-        "pe": 37.54,
+        "pe": 37.56,
         "rev_growth": 11.7,
         "margin": 27.6,
         "roe": 142.3,
@@ -1136,17 +1136,17 @@
       "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 30 samples",
       "backtest_low_sample": false,
       "avg_win_pct": 5.95,
-      "avg_loss_pct": -7.73,
+      "avg_loss_pct": -7.72,
       "ev_pct": -1.8,
       "setup_grade": "C",
       "breakout_level": 150.57,
-      "breakout_distance_pct": 11.8,
-      "rr": 0.97,
+      "breakout_distance_pct": 11.7,
+      "rr": 0.99,
       "position_sizing": {
         "shares": 6,
         "dollar_risk": 100.0,
-        "position_value": 807.81,
-        "risk_per_share": 15.94,
+        "position_value": 809.1,
+        "risk_per_share": 15.72,
         "direction": "short"
       },
       "sentiment": {
@@ -1155,36 +1155,36 @@
         "method": "crude keyword heuristic, NOT AI"
       },
       "relative_strength_1m": -12.0,
-      "relative_strength_3m": -36.4,
+      "relative_strength_3m": -36.5,
       "tech_notes": [
         "RSI 59",
         "Downtrend",
-        "1M -13.9%",
-        "RelVol 0.5x (5d/20d)"
+        "1M -13.8%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 14.46",
+        "P/E 14.48",
         "Rev +103.2%"
       ],
       "technicals": {
-        "rsi": 58.53,
-        "ma50": 160.81,
+        "rsi": 58.77,
+        "ma50": 160.82,
         "ma200": 196.7,
-        "mom_1m": -13.9,
-        "mom_3m": -41.6,
-        "pos_52w": 28.1,
+        "mom_1m": -13.8,
+        "mom_3m": -41.5,
+        "pos_52w": 28.2,
         "pos_52w_text": "28% of 52w range",
         "volatility": 4.33,
-        "price": 134.63,
+        "price": 134.85,
         "atr": 6.09,
         "sparkline": [
           141.83,
           141.85,
           140.11,
           136.67,
-          134.63
+          134.85
         ],
-        "volume_ratio": 0.53,
+        "volume_ratio": 0.56,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
         "sector_rel": -12.4,
         "sector_etf": "XLK",
@@ -1192,10 +1192,10 @@
         "support": 119.22,
         "resistance": 150.57,
         "rs_spy_1m": -12.0,
-        "rs_spy_3m": -36.4
+        "rs_spy_3m": -36.5
       },
       "fundamentals": {
-        "pe": 14.46,
+        "pe": 14.48,
         "rev_growth": 103.2,
         "margin": 62.5,
         "roe": 117.4,
@@ -1236,17 +1236,17 @@
       "backtest_note": "RSI 35-70 & below 200MA -> 5d fwd, 32 samples",
       "backtest_low_sample": false,
       "avg_win_pct": 5.5,
-      "avg_loss_pct": -5.15,
-      "ev_pct": 0.17,
-      "setup_grade": "C",
+      "avg_loss_pct": -5.13,
+      "ev_pct": 0.19,
+      "setup_grade": "B",
       "breakout_level": 292.91,
-      "breakout_distance_pct": 4.4,
-      "rr": 1.45,
+      "breakout_distance_pct": 4.1,
+      "rr": 1.6,
       "position_sizing": {
         "shares": 8,
         "dollar_risk": 100.0,
-        "position_value": 2244.31,
-        "risk_per_share": 12.37,
+        "position_value": 2250.0,
+        "risk_per_share": 11.66,
         "direction": "short"
       },
       "sentiment": {
@@ -1254,48 +1254,48 @@
         "label": "neutral",
         "method": "crude keyword heuristic, NOT AI"
       },
-      "relative_strength_1m": -4.5,
+      "relative_strength_1m": -4.4,
       "relative_strength_3m": -11.8,
       "tech_notes": [
-        "RSI 58",
+        "RSI 59",
         "Downtrend",
-        "1M -6.4%",
+        "1M -6.2%",
         "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 14.66",
+        "P/E 14.69",
         "Rev +24.7%"
       ],
       "technicals": {
-        "rsi": 57.98,
-        "ma50": 287.76,
+        "rsi": 58.76,
+        "ma50": 287.77,
         "ma200": 333.05,
-        "mom_1m": -6.4,
-        "mom_3m": -17.0,
-        "pos_52w": 53.0,
+        "mom_1m": -6.2,
+        "mom_3m": -16.8,
+        "pos_52w": 53.3,
         "pos_52w_text": "53% of 52w range",
         "volatility": 1.9,
-        "price": 280.54,
+        "price": 281.25,
         "atr": 7.37,
         "sparkline": [
           292.91,
           290.16,
           285.55,
           282.05,
-          280.54
+          281.25
         ],
-        "volume_ratio": 0.58,
+        "volume_ratio": 0.64,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
         "sector_rel": -9.2,
         "sector_etf": "XLC",
         "sector_name": "Communication Services",
         "support": 262.57,
         "resistance": 292.91,
-        "rs_spy_1m": -4.5,
+        "rs_spy_1m": -4.4,
         "rs_spy_3m": -11.8
       },
       "fundamentals": {
-        "pe": 14.66,
+        "pe": 14.69,
         "rev_growth": 24.7,
         "margin": 50.0,
         "roe": 44.3,
@@ -1309,106 +1309,6 @@
           "miss"
         ],
         "avg_post_earnings_move_pct": 5.1
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "total_score": 68.8,
-      "score_formula": "60% technical + 40% fundamental",
-      "technical_score": 26.7,
-      "fundamental_score": 46.0,
-      "rsi_score": 100.0,
-      "momentum_score": 30.0,
-      "fundamental_subscore": 92.0,
-      "volume_score": 30.0,
-      "confidence_pct": 60.0,
-      "horizon": "long_term",
-      "expected_window": "6-18+ months",
-      "horizon_reason": "Established uptrend, suited to holding",
-      "conviction": "Moderate",
-      "conviction_emoji": "\ud83d\udfe1",
-      "trigger": "Holding above 200-day MA",
-      "trend": "uptrend",
-      "trend_aligned": true,
-      "trade_direction": "long",
-      "backtest_winrate": 48.6,
-      "backtest_sample": 111,
-      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 111 samples",
-      "backtest_low_sample": false,
-      "avg_win_pct": 1.97,
-      "avg_loss_pct": -2.88,
-      "ev_pct": -0.52,
-      "setup_grade": "B",
-      "breakout_level": 476.88,
-      "breakout_distance_pct": 4.5,
-      "rr": 0.61,
-      "position_sizing": {
-        "shares": 2,
-        "dollar_risk": 100.0,
-        "position_value": 912.28,
-        "risk_per_share": 33.86,
-        "direction": "long"
-      },
-      "sentiment": {
-        "headline": null,
-        "label": "neutral",
-        "method": "crude keyword heuristic, NOT AI"
-      },
-      "relative_strength_1m": -2.1,
-      "relative_strength_3m": -5.7,
-      "tech_notes": [
-        "RSI 60",
-        "Uptrend",
-        "1M -4.1%",
-        "RelVol 0.4x (5d/20d)"
-      ],
-      "fund_notes": [
-        "P/E 23.8",
-        "Rev +18.8%"
-      ],
-      "technicals": {
-        "rsi": 59.71,
-        "ma50": 489.43,
-        "ma200": 450.36,
-        "mom_1m": -4.1,
-        "mom_3m": -10.9,
-        "pos_52w": 51.9,
-        "pos_52w_text": "52% of 52w range",
-        "volatility": 2.35,
-        "price": 456.14,
-        "atr": 10.23,
-        "sparkline": [
-          466.63,
-          463.73,
-          461.84,
-          462.17,
-          456.14
-        ],
-        "volume_ratio": 0.43,
-        "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": -2.5,
-        "sector_etf": "XLK",
-        "sector_name": "Technology",
-        "support": 422.28,
-        "resistance": 476.88,
-        "rs_spy_1m": -2.1,
-        "rs_spy_3m": -5.7
-      },
-      "fundamentals": {
-        "pe": 23.8,
-        "rev_growth": 18.8,
-        "margin": 41.2,
-        "roe": 34.2,
-        "debt_to_equity": 28.46,
-        "sector": "Technology",
-        "eps_estimate": 24.28,
-        "earnings_streak": [
-          "beat",
-          "beat",
-          "beat",
-          "beat"
-        ],
-        "avg_post_earnings_move_pct": 6.3
       }
     },
     {
@@ -1445,8 +1345,8 @@
       "position_sizing": {
         "shares": 4,
         "dollar_risk": 100.0,
-        "position_value": 1079.68,
-        "risk_per_share": 20.03,
+        "position_value": 1080.08,
+        "risk_per_share": 20.13,
         "direction": "long"
       },
       "sentiment": {
@@ -1454,48 +1354,48 @@
         "label": "neutral",
         "method": "crude keyword heuristic, NOT AI"
       },
-      "relative_strength_1m": 4.8,
-      "relative_strength_3m": 13.9,
+      "relative_strength_1m": 4.7,
+      "relative_strength_3m": 13.8,
       "tech_notes": [
         "RSI 79",
         "Uptrend",
-        "1M +2.8%",
-        "RelVol 0.5x (5d/20d)"
+        "1M +2.9%",
+        "RelVol 0.6x (5d/20d)"
       ],
       "fund_notes": [
-        "P/E 21.8",
+        "P/E 21.83",
         "Rev +12.1%"
       ],
       "technicals": {
-        "rsi": 78.95,
+        "rsi": 79.18,
         "ma50": 258.9,
         "ma200": 252.12,
-        "mom_1m": 2.8,
-        "mom_3m": 8.7,
-        "pos_52w": 87.9,
+        "mom_1m": 2.9,
+        "mom_3m": 8.8,
+        "pos_52w": 88.0,
         "pos_52w_text": "88% of 52w range",
         "volatility": 1.49,
-        "price": 269.92,
+        "price": 270.02,
         "atr": 5.36,
         "sparkline": [
           274.21,
           274.04,
           273.99,
           271.84,
-          269.92
+          270.02
         ],
-        "volume_ratio": 0.53,
+        "volume_ratio": 0.59,
         "volume_desc": "Relative volume = 5-day avg / 20-day avg",
-        "sector_rel": 6.5,
+        "sector_rel": 6.4,
         "sector_etf": "XLY",
         "sector_name": "Consumer Cyclical",
         "support": 249.89,
         "resistance": 274.21,
-        "rs_spy_1m": 4.8,
-        "rs_spy_3m": 13.9
+        "rs_spy_1m": 4.7,
+        "rs_spy_3m": 13.8
       },
       "fundamentals": {
-        "pe": 21.8,
+        "pe": 21.83,
         "rev_growth": 12.1,
         "margin": 16.9,
         "roe": 27.4,
@@ -1509,6 +1409,106 @@
           "miss"
         ],
         "avg_post_earnings_move_pct": 5.9
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "total_score": 59.8,
+      "score_formula": "60% technical + 40% fundamental",
+      "technical_score": 19.2,
+      "fundamental_score": 46.0,
+      "rsi_score": 55.0,
+      "momentum_score": 30.0,
+      "fundamental_subscore": 92.0,
+      "volume_score": 30.0,
+      "confidence_pct": 60.0,
+      "horizon": "long_term",
+      "expected_window": "6-18+ months",
+      "horizon_reason": "Established uptrend, suited to holding",
+      "conviction": "Moderate",
+      "conviction_emoji": "\ud83d\udfe1",
+      "trigger": "Holding above 200-day MA",
+      "trend": "uptrend",
+      "trend_aligned": true,
+      "trade_direction": "long",
+      "backtest_winrate": 48.2,
+      "backtest_sample": 110,
+      "backtest_note": "RSI 35-70 & above 200MA -> 5d fwd, 110 samples",
+      "backtest_low_sample": false,
+      "avg_win_pct": 1.97,
+      "avg_loss_pct": -2.88,
+      "ev_pct": -0.54,
+      "setup_grade": "B",
+      "breakout_level": 476.88,
+      "breakout_distance_pct": 4.3,
+      "rr": 0.56,
+      "position_sizing": {
+        "shares": 2,
+        "dollar_risk": 100.0,
+        "position_value": 914.62,
+        "risk_per_share": 35.03,
+        "direction": "long"
+      },
+      "sentiment": {
+        "headline": null,
+        "label": "neutral",
+        "method": "crude keyword heuristic, NOT AI"
+      },
+      "relative_strength_1m": -2.0,
+      "relative_strength_3m": -5.6,
+      "tech_notes": [
+        "RSI 61",
+        "Uptrend",
+        "1M -3.8%",
+        "RelVol 0.5x (5d/20d)"
+      ],
+      "fund_notes": [
+        "P/E 23.87",
+        "Rev +18.8%"
+      ],
+      "technicals": {
+        "rsi": 60.67,
+        "ma50": 489.45,
+        "ma200": 450.36,
+        "mom_1m": -3.8,
+        "mom_3m": -10.6,
+        "pos_52w": 52.5,
+        "pos_52w_text": "52% of 52w range",
+        "volatility": 2.34,
+        "price": 457.31,
+        "atr": 10.23,
+        "sparkline": [
+          466.63,
+          463.73,
+          461.84,
+          462.17,
+          457.31
+        ],
+        "volume_ratio": 0.49,
+        "volume_desc": "Relative volume = 5-day avg / 20-day avg",
+        "sector_rel": -2.4,
+        "sector_etf": "XLK",
+        "sector_name": "Technology",
+        "support": 422.28,
+        "resistance": 476.88,
+        "rs_spy_1m": -2.0,
+        "rs_spy_3m": -5.6
+      },
+      "fundamentals": {
+        "pe": 23.87,
+        "rev_growth": 18.8,
+        "margin": 41.2,
+        "roe": 34.2,
+        "debt_to_equity": 28.46,
+        "sector": "Technology",
+        "eps_estimate": 24.23,
+        "earnings_streak": [
+          "beat",
+          "beat",
+          "beat",
+          "beat"
+        ],
+        "avg_post_earnings_move_pct": 6.3
       }
     }
   ],
